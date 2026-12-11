@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gabriel Ugalde · Lead Consultant, AI &amp; Automation</title>
-<meta name="claude:search" content="A dark, second-brain style portfolio for an AI and automation professional, inspired by a knowledge graph. A live node graph drifts behind the hero, an interactive skill graph links his tools and skills, and there are case studies, an animated before-and-after chart, a career timeline, recommendations, an animated workflow, FAQ and a floating contact dock. Near-black with green, yellow and grey nodes, like an Obsidian graph view.">
+<meta name="claude:search" content="A dark, second-brain style portfolio for an AI and automation professional, inspired by a knowledge graph. A live node graph drifts behind the hero, an AI-brain shaped skill graph links his tools and skills, a heart-rate style career timeline, and there are case studies, an animated before-and-after chart, a career timeline, recommendations, an animated workflow, FAQ and a floating contact dock. Near-black with green, yellow and grey nodes, like an Obsidian graph view.">
 <meta name="description" content="Gabriel Ugalde, Lead Consultant in AI & Automation, Costa Rica. AI agents and workflow automations that turn hours of manual work into minutes.">
 <meta property="og:title" content="Gabriel Ugalde · AI & Automation">
 <meta property="og:description" content="AI agents and workflow automations that turn hours of manual work into minutes.">
@@ -344,18 +344,18 @@ a{color:inherit}
 </style>
 <section class="band" id="recommendations">
   <div class="wrap">
-    <div class="ch"><div><span class="n">02</span><h2>What my leaders say</h2></div><p>Recommendations from the managers and leads I worked with at IBM, as written on LinkedIn.</p></div>
+    <div class="ch"><div><span class="n">02</span><h2>What my leaders say</h2></div><p>Key lines from the recommendations my managers and leads wrote on LinkedIn.</p></div>
     <div class="recs">
       <figure class="rc lead"><span class="q" aria-hidden="true">“</span>
-        <blockquote>I had the pleasure of working with Gabriel and witnessing his professional growth firsthand. Throughout our time working together, he consistently demonstrated a strong work ethic, dedication, and a genuine commitment to delivering excellent customer service. One of the qualities I particularly appreciate about Gabriel is his problem-solving mindset and ability to embrace innovation. He demonstrated <mark>a strong ability to leverage AI tools effectively, finding practical ways to improve processes</mark>, increase efficiency, and approach challenges…</blockquote>
+        <blockquote>One of the qualities I particularly appreciate about Gabriel is his problem-solving mindset and ability to embrace innovation. He demonstrated <mark>a strong ability to leverage AI tools effectively, finding practical ways to improve processes</mark>…</blockquote>
         <figcaption><span class="in" aria-hidden="true">DR</span><b>Diana Rodríguez Carvajal</b><span class="t">HR &amp; Contractor Operations · Team Leadership · Process Improvement</span><span class="rel">Managed Gabriel directly · Dec 2026</span></figcaption>
       </figure>
       <figure class="rc"><span class="q" aria-hidden="true">“</span>
-        <blockquote>I had the pleasure of working with Gabriel Ugalde during our Innovation Fair this year, where he demonstrated <mark>creativity, initiative, and a strong passion for innovation</mark>. Gabriel played an important role in developing and bringing forward innovative ideas, showing his ability to think outside the box and identify opportunities for improvement. I was particularly impressed by his presentation skills, confidence, and ability to clearly articulate his ideas in front of an audience. His enthusiasm, preparation, and willingness to challenge conventional thinking truly stood out. I highly recommend Gabriel and look forward to seeing the impact he will continue to make.</blockquote>
+        <blockquote>Gabriel played an important role in developing and bringing forward innovative ideas, showing his ability to <mark>think outside the box and identify opportunities for improvement</mark>. His enthusiasm, preparation, and willingness to challenge conventional thinking truly stood out. I highly recommend Gabriel and look forward to seeing the impact he will continue to make.</blockquote>
         <figcaption><span class="in" aria-hidden="true">EU</span><b>Edgar Ugalde Alvarado</b><span class="t">WFM Leader, Public Market · WFM Costa Rica Lead</span><span class="rel">Senior colleague · Dec 2026</span></figcaption>
       </figure>
       <figure class="rc"><span class="q" aria-hidden="true">“</span>
-        <blockquote>Gabo I would like to recognize and thank you for all the support you provided during our time working together, particularly while providing support to SSA as vendor management. Your sense of <mark>responsibility, accountability, and ownership were truly outstanding</mark> and made a meaningful difference in our day-to-day work. I always appreciated your proactive approach, reliability, and commitment to following things through…</blockquote>
+        <blockquote>Your sense of <mark>responsibility, accountability, and ownership were truly outstanding</mark> and made a meaningful difference in our day-to-day work. I always appreciated your proactive approach, reliability, and commitment to following things through.</blockquote>
         <figcaption><span class="in" aria-hidden="true">CV</span><b>Camila Villar</b><span class="t">SSA IBM Consulting Workforce Management Lead, IBM</span><span class="rel">Senior colleague · Dec 2026</span></figcaption>
       </figure>
     </div>
@@ -444,7 +444,7 @@ a{color:inherit}
 <style>
 .kg2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,20em);gap:18px;align-items:stretch}
 .gfig{position:relative;min-height:660px;background:radial-gradient(120% 90% at 50% 40%,#202020,#1b1b1b 70%);border:1px solid var(--line);border-radius:16px;overflow:hidden;touch-action:none}
-.gfig canvas{position:absolute;inset:0;width:100%;height:100%;cursor:grab}
+.gfig canvas{position:absolute;inset:0;width:100%;height:100%;cursor:default}
 .gfig canvas.drag{cursor:grabbing}
 .gleg{position:absolute;left:16px;top:14px;display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--txt);pointer-events:none}
 .gleg span{display:inline-flex;align-items:center;gap:7px}
@@ -460,10 +460,11 @@ a{color:inherit}
 .gch button i{width:7px;height:7px;border-radius:50%}
 .gpan .btn{align-self:flex-start;min-height:44px;padding:8px 18px}
 @media(max-width:900px){.kg2{grid-template-columns:minmax(0,1fr)}.gfig{min-height:440px}}
+@media(max-width:600px){.gfig{min-height:360px}}
 </style>
 <section class="band" id="graph">
   <div class="wrap">
-    <div class="ch"><div><span class="n">04</span><h2>Skill graph</h2></div><p>How my tools and skills connect, from my work and my Credly profile. Hover or tap a node, drag to rearrange.</p></div>
+    <div class="ch"><div><span class="n">04</span><h2>Skill graph</h2></div><p>My tools and skills as an AI brain: technology on one side, people on the other, always connected. Hover or tap a node.</p></div>
     <div class="kg2">
       <div class="gfig" id="gfig"><canvas id="gc" aria-label="Interactive graph of tools and skills. Use the panel to browse it by keyboard."></canvas>
         <div class="gleg" aria-hidden="true"><span><i style="background:transparent;border:2px solid var(--ac)"></i>Areas</span><span><i style="background:var(--y)"></i>Skills</span><span><i style="background:var(--g)"></i>Tools</span></div>
@@ -526,6 +527,17 @@ a{color:inherit}
 .tl{margin-top:clamp(48px,6vw,80px)}
 .scroll{overflow-x:auto}
 .gantt{min-width:720px;border-top:1px solid var(--ink)}
+.ecg{min-width:720px;border-top:1px solid var(--ink);padding-top:10px}
+.ecg svg{display:block;overflow:visible}
+.ecg .ey{font:600 13px Inter,sans-serif;fill:var(--mut)}
+.ecg .el{font:600 13px Inter,sans-serif}
+.ecg .en{font:600 13px Inter,sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.ecg .ed{font:500 12px Inter,sans-serif;fill:var(--mut);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.ecg .trace{stroke-dasharray:110 890;animation:sweep 4.2s linear infinite;animation-delay:var(--d)}
+.ecg .now{animation:beat 1.2s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+@keyframes sweep{from{stroke-dashoffset:1000}to{stroke-dashoffset:0}}
+@keyframes beat{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.6);opacity:.55}}
+@media (prefers-reduced-motion:reduce){.ecg .trace{stroke-dasharray:none}}
 .gl{display:grid;grid-template-columns:15em minmax(0,1fr);align-items:center;border-bottom:1px solid var(--line)}
 .gl.lane{display:block;padding:12px 0 6px;font-weight:600;font-size:14px;color:var(--mut);border-bottom:0}
 .gl.lane i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:8px;vertical-align:1px}
@@ -577,7 +589,7 @@ a{color:inherit}
     </div>
     <div class="tl">
       <div class="kh"><h3>Five years of work and study, side by side</h3><p>My roles at IBM ran in parallel with a bachelor's, IBM's technical academy and now an MBA. Drawn to scale from January 2022.</p></div>
-      <div class="scroll"><div class="gantt" id="gantt"></div></div>
+      <div class="scroll"><div class="ecg" id="ecg"></div></div>
     </div>
   </div>
 </section>
@@ -812,99 +824,119 @@ let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
   const hgio=new IntersectionObserver(es=>{es.forEach(e=>{run=e.isIntersecting;cancelAnimationFrame(raf);if(run)frame();});});hgio.observe(hero);
 }
 
-/* Skill graph: tools and skills from his work, LinkedIn and Credly */
+/* Skill graph: an AI brain. Technology on the left hemisphere, people on the right */
 const GN=[
-  ['ai','AI & agents','h'],['auto','Automation & data','h'],['cloud','Cloud & engineering','h'],['pmg','Project management','h'],['lead','Leadership','h'],['proc','Process & customer','h'],
-  ['wxo','watsonx Orchestrate + ADK','t'],['ica','IBM ICA','t'],['bob','IBM Bob','t'],['cc','Claude Code','t'],['m365','Microsoft 365 Copilot','t'],['cps','Copilot Studio','t'],['lc','LangChain','t'],['crew','CrewAI','t'],
-  ['pa','Power Automate','t'],['sp','SharePoint','t'],['xl','Excel','t'],['py','Python','t'],['api','APIs','t'],['rag','RAG','t'],
-  ['ibmc','IBM Cloud','t'],['gcp','Google Cloud','t'],['lnx','Linux','t'],['ctr','Containers','t'],['sdlc','SDLC tool suites','t'],
-  ['mon','Monday.com','t'],['sapf','SAP Fieldglass','t'],['sapa','SAP Ariba','t'],
-  ['gen','Generative AI','s'],['agents','AI agents','s'],['pe','Prompt engineering','s'],['ml','Machine learning','s'],['nlp','NLP','s'],['tai','Trustworthy AI','s'],
-  ['wf','Workflows','s'],['ta','Test automation','s'],['da','Data analysis','s'],
-  ['ccmp','Cloud computing','s'],['sd','Software development','s'],
-  ['agile','Agile','s'],['scrum','Scrum','s'],['kan','Kanban','s'],['spr','Sprint planning','s'],['rel','Release management','s'],['scope','Scope management','s'],['risk','Risk management','s'],['dt','Design thinking','s'],
-  ['ldr','Team leadership','s'],['stake','Stakeholder management','s'],['collab','Collaboration','s'],['comm','Communication','s'],['pres','Giving presentations','s'],['grow','Growth mindset','s'],['crit','Critical thinking','s'],['ps','Problem solving','s'],['chg','Change management','s'],['eq','Emotional intelligence','s'],
-  ['pi','Process improvement','s'],['pm','Process mapping','s'],['sla','SLA management','s'],['qm','Quality management','s'],['cm','Contractor management','s'],['csx','Customer success','s'],['brm','Business relationships','s'],['cons','Consulting','s']
+  ['ai','AI & agents','h',-1,-.3],['auto','Automation & data','h',-1,0],['cloud','Cloud & engineering','h',-1,.3],
+  ['lead','Leadership','h',1,-.3],['pmg','Project management','h',1,0],['proc','Process & customer','h',1,.3],
+  ['wxo','watsonx Orchestrate','t','ai'],['cc','Claude Code','t','ai'],['cps','Copilot Studio','t','ai'],['gen','Generative AI','s','ai'],['agents','AI agents','s','ai'],
+  ['py','Python','t','auto'],['pa','Power Automate','t','auto'],['api','APIs','t','auto'],['rag','RAG','t','auto'],['xl','Excel','t','auto'],
+  ['gcp','Google Cloud','t','cloud'],['ibmc','IBM Cloud','t','cloud'],['lnx','Linux','t','cloud'],['sdlc','SDLC tool suites','t','cloud'],
+  ['ldr','Team leadership','s','lead'],['stake','Stakeholder management','s','lead'],['comm','Communication','s','lead'],['chg','Change management','s','lead'],
+  ['agile','Agile','s','pmg'],['scrum','Scrum','s','pmg'],['rel','Release management','s','pmg'],['dt','Design thinking','s','pmg'],
+  ['pi','Process improvement','s','proc'],['pm','Process mapping','s','proc'],['sla','SLA management','s','proc'],['csx','Customer success','s','proc']
 ];
 const GE=[
-  ['ai',['wxo','ica','bob','cc','m365','cps','lc','crew','gen','agents','pe','ml','nlp','tai']],
-  ['auto',['pa','sp','xl','py','api','rag','wf','ta','da']],
-  ['cloud',['ibmc','gcp','lnx','ctr','sdlc','ccmp','sd']],
-  ['pmg',['mon','agile','scrum','kan','spr','rel','scope','risk','dt']],
-  ['lead',['ldr','stake','collab','comm','pres','grow','crit','ps','chg','eq']],
-  ['proc',['sapf','sapa','pi','pm','sla','qm','cm','csx','brm','cons']],
-  ['wxo',['ica','py','agents']],['cps',['pa','m365','agents']],['pa',['sp','wf']],['rag',['lc','gen']],['cc',['py','sd']],['gcp',['lnx','ccmp']],['ctr',['lnx']],
-  ['agile',['scrum','kan']],['scrum',['spr']],['rel',['sdlc']],['pi',['pm']],['stake',['brm']],['gen',['pe']],['xl',['da']],['ibmc',['ccmp']],['sapf',['cm']],['ldr',['chg']]
+  ['ai',['wxo','cc','cps','gen','agents']],['auto',['py','pa','api','rag','xl']],['cloud',['gcp','ibmc','lnx','sdlc']],
+  ['lead',['ldr','stake','comm','chg']],['pmg',['agile','scrum','rel','dt']],['proc',['pi','pm','sla','csx']],
+  ['ai',['auto']],['auto',['cloud']],['lead',['pmg']],['pmg',['proc']],
+  ['ai',['lead']],['auto',['pmg']],['cloud',['proc']],
+  ['wxo',['py','agents']],['cps',['pa']],['rag',['gen']],['cc',['py']],['gcp',['lnx']],['agile',['scrum']],['rel',['sdlc']],['pi',['pm']],['stake',['csx']]
 ];
-const TYPE={s:'Skill',t:'Tool',h:'Category'};
-seed=5;const gNodes=GN.map(([id,l,t])=>({id,l,t,x:0,y:0,fx:null,fy:null,ph:rnd()*6.28}));
+const TYPE={s:'Skill',t:'Tool',h:'Area'};
+const gNodes=GN.map(([id,l,t,a,b])=>({id,l,t,side:typeof a==='number'?a:null,ny:typeof b==='number'?b:null,hub:typeof a==='string'?a:null,x:0,y:0,ax:0,ay:0,ph:0}));
 const gById=Object.fromEntries(gNodes.map(n=>[n.id,n]));
 const gLinks=[];GE.forEach(([a,bs])=>bs.forEach(b=>gLinks.push([gById[a],gById[b]])));
 const gAdj={};gNodes.forEach(n=>gAdj[n.id]=new Set());gLinks.forEach(([a,b])=>{gAdj[a.id].add(b.id);gAdj[b.id].add(a.id);});
 let gSel=null,gHover=null;
 const gColor=t=>t==='s'?COL.s:t==='h'?COL.p:COL.t;
-const gRad=n=>n.t==='h'?11:n.t==='t'?6.5:5;
+const gRad=n=>n.t==='h'?10:6;
 let gSelect=()=>{};
 {
   const fig=$('gfig'),cv=$('gc'),ctx=cv.getContext('2d');
-  let W=0,H=0,dpr=1,alpha=1,raf=0,vis=false,drag=null,moved=false;
-  const place=()=>{seed=3;const hubs=gNodes.filter(n=>n.t==='h');hubs.forEach((n,i)=>{const a=i/hubs.length*6.28+.5;const sm=W<600;n.ax=.5+Math.cos(a)*(sm?.24:.29);n.ay=.5+Math.sin(a)*(sm?.2:.25);n.x=n.ax*W;n.y=n.ay*H;});gNodes.forEach(n=>{if(n.t!=='h'){const hub=gNodes.find(h=>h.t==='h'&&gAdj[h.id].has(n.id))||{x:W/2,y:H/2};n.x=hub.x+(rnd()-.5)*90;n.y=hub.y+(rnd()-.5)*90;}});};
-  const size=()=>{dpr=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);place();alpha=1;};
-  let temp=60,gT=0;
-  const step=()=>{
-    const n=gNodes.length,k=.66*Math.sqrt(W*H/n);
-    for(const a of gNodes){a.dx=0;a.dy=0;}
-    for(let i=0;i<n;i++){const a=gNodes[i];
-      for(let j=i+1;j<n;j++){const b=gNodes[j];let dx=a.x-b.x,dy=a.y-b.y,d=Math.hypot(dx,dy)||.1;const f=k*k/d;dx=dx/d*f;dy=dy/d*f;a.dx+=dx;a.dy+=dy;b.dx-=dx;b.dy-=dy;}}
-    for(const [a,b] of gLinks){const w=(a.t==='h'||b.t==='h')?1.5:.5;let dx=a.x-b.x,dy=a.y-b.y,d=Math.hypot(dx,dy)||.1;const f=d*d/k*w;dx=dx/d*f;dy=dy/d*f;a.dx-=dx;a.dy-=dy;b.dx+=dx;b.dy+=dy;}
-    const mx=Math.min(110,W*.12),my=56;
-    for(const a of gNodes){
-      if(a.t==="h"){a.dx+=(a.ax*W-a.x)*k*.14;a.dy+=(a.ay*H-a.y)*k*.14;}else{const sm=W<600;a.dx+=(W/2-a.x)*k*(sm?.05:.02);a.dy+=(H/2-a.y)*k*(sm?.06:.028);}
-      if(!REDUCE){a.dx+=Math.cos(gT*.7+a.ph)*k*1.6;a.dy+=Math.sin(gT*.55+a.ph*1.3)*k*1.6;}
-      if(a.fx!=null){a.x=a.fx;a.y=a.fy;continue;}
-      const d=Math.hypot(a.dx,a.dy)||1,mv=Math.min(d,temp);
-      a.x+=a.dx/d*mv;a.y+=a.dy/d*mv;
-      a.x=Math.max(mx,Math.min(W-mx,a.x));a.y=Math.max(my,Math.min(H-my-14,a.y));
+  let W=0,H=0,dpr=1,raf=0,vis=false,t=0,cx=0,cy=0,bw=0,bh=0,pulses=[];
+  /* hemisphere outline: a lobed ellipse with gyri */
+  const hemi=(side,a)=>{const r=1+.045*Math.sin(a*9)+.025*Math.sin(a*17+1);return[cx+side*(bw*.255)+Math.cos(a)*bw*.235*r,cy+Math.sin(a)*bh*.47*r];};
+  const layout=()=>{
+    bw=Math.min(W*.96,H*1.62);bh=bw*.6;cx=W/2;cy=H/2+8;
+    seed=9;
+    for(const n of gNodes){
+      if(n.t==='h'){n.ax=cx+n.side*bw*.27;n.ay=cy+n.ny*bh;}
     }
-    temp=Math.max(temp*.965,.55);alpha=temp/60;gT+=.016;
+    const kids={};gNodes.forEach(n=>{if(n.hub)(kids[n.hub]=kids[n.hub]||[]).push(n);});
+    for(const [h,list] of Object.entries(kids)){
+      const hub=gById[h];
+      list.forEach((n,i)=>{
+        const spread=Math.PI*1.1,base=-spread/2+i/Math.max(list.length-1,1)*spread;
+        const ang=hub.side<0?Math.PI-base:base;
+        const rr=bw*(.085+(i%2)*.035);
+        n.ax=hub.ax+Math.cos(ang)*rr;n.ay=hub.ay+Math.sin(ang)*rr*.7;
+        n.ph=rnd()*6.28;
+      });
+    }
+    gNodes.forEach(n=>{if(n.t==='h')n.ph=rnd()*6.28;n.x=n.ax;n.y=n.ay;});
   };
+  const size=()=>{dpr=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);layout();};
   const focus=()=>gSel||gHover;
+  const drawBrain=()=>{
+    for(const side of [-1,1]){
+      ctx.beginPath();
+      for(let i=0;i<=120;i++){const [x,y]=hemi(side,i/120*Math.PI*2);i?ctx.lineTo(x,y):ctx.moveTo(x,y);}
+      ctx.closePath();
+      const g=ctx.createRadialGradient(cx+side*bw*.25,cy,bw*.02,cx+side*bw*.25,cy,bw*.3);
+      g.addColorStop(0,'rgba(255,90,54,.07)');g.addColorStop(1,'rgba(255,90,54,.015)');
+      ctx.fillStyle=g;ctx.fill();ctx.strokeStyle='rgba(255,90,54,.28)';ctx.lineWidth=1.4;ctx.stroke();
+      /* sulci */
+      ctx.strokeStyle='rgba(255,255,255,.05)';ctx.lineWidth=1.2;
+      for(let k=0;k<4;k++){ctx.beginPath();const y0=cy+(-.32+k*.21)*bh;const xa=cx+side*bw*.07,xb=cx+side*bw*.45;ctx.moveTo(xa,y0);ctx.bezierCurveTo(xa+side*bw*.1,y0-bh*.08,xb-side*bw*.12,y0+bh*.07,xb,y0-bh*.02);ctx.stroke();}
+    }
+    ctx.font='600 12px Inter, system-ui, sans-serif';ctx.fillStyle='rgba(240,240,238,.42)';ctx.textAlign='center';
+    ctx.fillText('Technology',cx-bw*.27,cy-bh*.55);ctx.fillText('People',cx+bw*.27,cy-bh*.55);
+  };
   const draw=()=>{
     ctx.clearRect(0,0,W,H);
+    drawBrain();
     const f=focus(),nb=f?gAdj[f.id]:null;
     for(const [a,b] of gLinks){
-      const on=f&&(a===f||b===f);
-      ctx.strokeStyle=on?gColor(a===f?b.t:a.t):f?'rgba(80,80,80,.35)':'rgba(120,120,120,.45)';
-      ctx.globalAlpha=on?.9:1;ctx.lineWidth=on?1.6:.8;ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke();
+      const on=f&&(a===f||b===f);const cross=a.t==='h'&&b.t==='h'&&a.side!==b.side;
+      ctx.strokeStyle=on?gColor(a===f?b.t:a.t):cross?'rgba(255,90,54,.32)':f?'rgba(90,90,90,.3)':'rgba(140,140,140,.38)';
+      ctx.lineWidth=on?1.6:cross?1.2:.8;ctx.beginPath();
+      if(cross){ctx.moveTo(a.x,a.y);ctx.quadraticCurveTo(cx,(a.y+b.y)/2-bh*.06,b.x,b.y);}else{ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);}
+      ctx.stroke();
     }
-    ctx.globalAlpha=1;
-    ctx.font='500 12px Inter, system-ui, sans-serif';ctx.textAlign='center';ctx.lineJoin='round';
+    /* synapse pulses */
+    for(const p of pulses){const [a,b]=p.e;const cross=a.t==='h'&&b.t==='h'&&a.side!==b.side;let x,y;const s=p.s;
+      if(cross){const qx=cx,qy=(a.y+b.y)/2-bh*.06;x=(1-s)*(1-s)*a.x+2*(1-s)*s*qx+s*s*b.x;y=(1-s)*(1-s)*a.y+2*(1-s)*s*qy+s*s*b.y;}else{x=a.x+(b.x-a.x)*s;y=a.y+(b.y-a.y)*s;}
+      ctx.globalAlpha=Math.sin(s*Math.PI);ctx.fillStyle=p.c;ctx.beginPath();ctx.arc(x,y,2.6,0,7);ctx.fill();}
+    ctx.globalAlpha=1;ctx.textAlign='center';ctx.lineJoin='round';
     for(const n of gNodes){
-      const dim=f&&n!==f&&!nb.has(n.id);const r=gRad(n)+(n===f?3:0);
-      ctx.globalAlpha=dim?.22:1;
-      if(n.t==='h'){ctx.strokeStyle=COL.p;ctx.lineWidth=2.5;ctx.fillStyle=COL.bg;ctx.beginPath();ctx.arc(n.x,n.y,r,0,7);ctx.fill();ctx.stroke();ctx.fillStyle=COL.p;ctx.beginPath();ctx.arc(n.x,n.y,4.5,0,7);ctx.fill();}
+      const dim=f&&n!==f&&!nb.has(n.id);const glow=n.t==='h'?1+.12*Math.sin(t*2+n.ph):1;const r=gRad(n)*glow+(n===f?3:0);
+      ctx.globalAlpha=dim?.2:1;
+      if(n.t==='h'){ctx.fillStyle=COL.bg;ctx.strokeStyle=COL.p;ctx.lineWidth=2.5;ctx.beginPath();ctx.arc(n.x,n.y,r,0,7);ctx.fill();ctx.stroke();ctx.fillStyle=COL.p;ctx.beginPath();ctx.arc(n.x,n.y,4.2,0,7);ctx.fill();}
       else{ctx.fillStyle=gColor(n.t);ctx.beginPath();ctx.arc(n.x,n.y,r,0,7);ctx.fill();}
       if(n===f){ctx.strokeStyle=gColor(n.t);ctx.globalAlpha=.35;ctx.lineWidth=6;ctx.beginPath();ctx.arc(n.x,n.y,r+5,0,7);ctx.stroke();ctx.globalAlpha=1;}
-      const show=!f||!dim;
-      if(show&&(n.t==='h'||(W>520&&!f)||(f&&!dim))){
-        ctx.globalAlpha=dim?.22:(n.t==='s'&&!f?.78:1);ctx.font=(n.t==='h'||n===f?'600 ':'500 ')+(n.t==='h'?13:n.t==='s'?11:12)+'px Inter, system-ui, sans-serif';
-        const tw=ctx.measureText(n.l).width,lx=Math.max(tw/2+6,Math.min(W-tw/2-6,n.x));ctx.strokeStyle=COL.bg;ctx.lineWidth=4;ctx.strokeText(n.l,lx,n.y+r+(n.t==='s'?13:15));ctx.fillStyle=n.t==='h'?'#f0f0ee':n.t==='s'?'#e9e3a6':COL.txt;ctx.fillText(n.l,lx,n.y+r+(n.t==='s'?13:15));
+      if(n.t==='h'||W>560||(f&&!dim)){
+        ctx.globalAlpha=dim?.2:1;ctx.font=(n.t==='h'||n===f?'600 ':'500 ')+(n.t==='h'?13:12)+'px Inter, system-ui, sans-serif';
+        const tw=ctx.measureText(n.l).width,lx=Math.max(tw/2+6,Math.min(W-tw/2-6,n.x)),ly=n.y+r+14;
+        ctx.strokeStyle=COL.bg;ctx.lineWidth=4;ctx.strokeText(n.l,lx,ly);ctx.fillStyle=n.t==='h'?'#f0f0ee':n.t==='s'?'#e9e3a6':COL.txt;ctx.fillText(n.l,lx,ly);
       }
     }
     ctx.globalAlpha=1;
   };
-  const loop=()=>{if(!REDUCE)step();draw();if(vis&&!REDUCE)raf=requestAnimationFrame(loop);};
-  const kick=(a=.6)=>{temp=Math.max(temp,a*30);alpha=temp/60;cancelAnimationFrame(raf);if(vis)loop();else draw();};
-  const settle=()=>{temp=Math.min(W,H)/6;for(let i=0;i<320;i++)step();temp=.6;alpha=temp/60;};
-  const hit=(x,y)=>{let best=null,bd=1e9;for(const n of gNodes){const d=Math.hypot(n.x-x,n.y-y);if(d<gRad(n)+10&&d<bd){bd=d;best=n;}}return best;};
+  const tick=()=>{
+    t+=.016;
+    for(const n of gNodes){n.x=n.ax+Math.sin(t*.8+n.ph)*3.2;n.y=n.ay+Math.cos(t*.65+n.ph*1.3)*2.6;}
+    if(pulses.length<14&&Math.random()<.22){const e=gLinks[Math.floor(Math.random()*gLinks.length)];const fl=Math.random()<.5;pulses.push({e:fl?[e[1],e[0]]:e,s:0,v:.012+Math.random()*.014,c:Math.random()<.6?COL.p:COL.s});}
+    pulses.forEach(p=>p.s+=p.v);pulses=pulses.filter(p=>p.s<1);
+  };
+  const loop=()=>{tick();draw();if(vis)raf=requestAnimationFrame(loop);};
+  const hit=(x,y)=>{let best=null,bd=1e9;for(const n of gNodes){const d=Math.hypot(n.x-x,n.y-y);if(d<gRad(n)+11&&d<bd){bd=d;best=n;}}return best;};
   const pos=e=>{const r=cv.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top];};
-  cv.addEventListener('pointerdown',e=>{const [x,y]=pos(e);const n=hit(x,y);moved=false;if(n){drag=n;n.fx=x;n.fy=y;cv.setPointerCapture(e.pointerId);cv.classList.add('drag');kick(.3);}});
-  cv.addEventListener('pointermove',e=>{const [x,y]=pos(e);if(drag){moved=true;drag.fx=x;drag.fy=y;kick(.3);return;}const n=hit(x,y);if(n!==gHover&&e.pointerType==='mouse'){gHover=n;cv.style.cursor=n?'pointer':'grab';if(!gSel)renderPanel(n);draw();}});
-  cv.addEventListener('pointerup',e=>{const [x,y]=pos(e);if(drag){drag.fx=drag.fy=null;const n=drag;drag=null;cv.classList.remove('drag');if(!moved)gSelect(n===gSel?null:n);kick(.2);}else if(!hit(x,y))gSelect(null);});
-  cv.addEventListener('pointerleave',()=>{if(gHover){gHover=null;if(!gSel)renderPanel(null);draw();}});
+  cv.addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;const n=hit(...pos(e));if(n!==gHover){gHover=n;cv.style.cursor=n?'pointer':'default';if(!gSel)renderPanel(n);if(REDUCE)draw();}});
+  cv.addEventListener('click',e=>{const n=hit(...pos(e));gSelect(n&&n!==gSel?n:null);});
+  cv.addEventListener('pointerleave',()=>{if(gHover){gHover=null;if(!gSel)renderPanel(null);if(REDUCE)draw();}});
   gSelect=n=>{gSel=n;renderPanel(n);draw();};
-  const gro=new ResizeObserver(()=>{size();settle();draw();});gro.observe(cv);
-  const gio=new IntersectionObserver(es=>{es.forEach(e=>{vis=e.isIntersecting;if(vis)kick(.15);else cancelAnimationFrame(raf);});},{threshold:.1});gio.observe(fig);
+  const gro=new ResizeObserver(()=>{size();draw();});gro.observe(cv);
+  const gio=new IntersectionObserver(es=>{es.forEach(e=>{vis=e.isIntersecting&&!REDUCE;cancelAnimationFrame(raf);if(vis)loop();else draw();});},{threshold:.1});gio.observe(fig);
 }
 function renderPanel(n){
   const P=$('gpan');
@@ -920,15 +952,48 @@ function renderPanel(n){
 $('gpan').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.case!=null&&window.__openCase){window.__openCase(+b.dataset.case);return;}if(b.dataset.g!=null)gSelect(b.dataset.g?gById[b.dataset.g]:null);});
 renderPanel(null);
 
-/* Career timeline (from the first version), months from Jan 2022 */
+/* Career timeline as a heart-rate monitor, months from Jan 2022 */
 {
   const m=(y,mo)=>(y-2022)*12+mo-1,SPAN=60;
   const lanes=[
     ['Work at IBM',COL.p,[['Contractor Fulfillment Specialist','Apr 2024 – Dec 2026',m(2024,4),m(2026,12)+1],['Workforce Management Intern','Sept 2023 – Apr 2024',m(2023,9),m(2024,4)+1]]],
-    ['IBM Learning Now program',COL.t,[['AI & Automation Academy','Jun – Dec 2025 · Top Student',m(2025,6),m(2025,12)+1],['Infrastructure Bootcamp','Jun – Jul 2025',m(2025,6),m(2025,7)+1],['Programming Bootcamp','Mar – Apr 2025',m(2025,3),m(2025,4)+1]]],
+    ['IBM Learning Now program','#f0f0ee',[['AI & Automation Academy','Jun – Dec 2025 · Top Student',m(2025,6),m(2025,12)+1],['Infrastructure Bootcamp','Jun – Jul 2025',m(2025,6),m(2025,7)+1],['Programming Bootcamp','Mar – Apr 2025',m(2025,3),m(2025,4)+1]]],
     ['ULACIT and certifications',COL.s,[['MBA in Technology Management','Apr 2026 – in progress',m(2026,4),SPAN,1],['Google Cloud Computing Foundations','Jan – Aug 2026',m(2026,1),m(2026,8)+1],['BSBA, bilingual','Jan 2022 – Dec 2025',m(2022,1),m(2025,12)+1],['Data Science with Python Bootcamp','Aug – Oct 2022',m(2022,8),m(2022,10)+1]]]
   ];
-  $('gantt').innerHTML=lanes.map(([lane,c,items])=>`<div class="gl lane"><i style="background:${c}"></i>${esc(lane)}</div>`+items.map(([n,d,s,e,now])=>`<div class="gl"><div class="nm">${esc(n)}<small>${esc(d)}</small></div><div class="gt"><div class="gb${now?' now':''}" style="left:${(s/SPAN*100).toFixed(2)}%;width:${(Math.max(e-s,1)/SPAN*100).toFixed(2)}%;background:${c};border-color:${c}" title="${esc(n)}"></div></div></div>`).join('')).join('')+`<div class="gx"><span></span><div class="ys">${[2022,2023,2024,2025,2026].map(y=>`<span>${y}</span>`).join('')}</div></div>`;
+  const box=$('ecg');
+  const LANE=176,TOP=8,LW=184;
+  const render=()=>{
+    const W=Math.max(box.clientWidth,720),PW=W-LW-8,X=v=>LW+v/SPAN*PW;
+    let svg=`<svg width="${W}" height="${TOP+lanes.length*LANE+30}" viewBox="0 0 ${W} ${TOP+lanes.length*LANE+30}" role="img" aria-label="Career timeline drawn as a heart-rate line, 2022 to 2026">`;
+    for(let y=0;y<=5;y++){const x=X(y*12);svg+=`<line x1="${x}" x2="${x}" y1="${TOP}" y2="${TOP+lanes.length*LANE}" stroke="#2a2a2a"/>`;if(y<5)svg+=`<text x="${x+6}" y="${TOP+lanes.length*LANE+20}" class="ey">${2022+y}</text>`;}
+    lanes.forEach(([lane,c,items],li)=>{
+      const base=TOP+li*LANE+102;
+      /* build the trace: flat when idle, a beat every ~26px while active, a tall spike at each start */
+      const active=x=>items.some(([, ,s,e])=>x>=X(s)&&x<=X(e));
+      const starts=items.map(([, ,s])=>X(s));
+      let d=`M${LW} ${base}`,x=LW;
+      while(x<LW+PW){
+        const st=starts.find(sx=>sx>=x&&sx<x+26);
+        if(st!=null){d+=` L${st-4} ${base} L${st-1} ${base+8} L${st+3} ${base-46} L${st+7} ${base+16} L${st+11} ${base} `;x=st+11;continue;}
+        if(active(x+13)){d+=` L${x+6} ${base} L${x+9} ${base-5} L${x+12} ${base+4} L${x+15} ${base-20} L${x+18} ${base+7} L${x+21} ${base}`;x+=26;}
+        else{d+=` L${Math.min(x+26,LW+PW)} ${base}`;x+=26;}
+      }
+      svg+=`<text x="0" y="${base-6}" class="el" fill="${c}">${esc(lane)}</text>`;
+      svg+=`<path d="${d}" fill="none" stroke="${c}" stroke-opacity=".38" stroke-width="1.6" stroke-linejoin="round"/>`;
+      svg+=`<path d="${d}" pathLength="1000" fill="none" stroke="${c}" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" class="trace" style="--d:${li*.7}s;filter:drop-shadow(0 0 4px ${c})"/>`;
+      /* labels at each start spike, stacked to avoid collisions */
+      const sorted=[...items].sort((a,b)=>a[2]-b[2]);const ends=[];
+      sorted.forEach(([n,dt,s,e,now])=>{
+        const w=Math.max(n.length*7.2,dt.length*6.6);const lx=Math.min(X(s)+12,W-w-6);let row=0;while(ends[row]!=null&&lx<ends[row]+10)row++;
+        ends[row]=lx+w;
+        const ly=row<2?TOP+li*LANE+14+row*30:base+28+(row-2)*30;
+        svg+=`<text x="${lx}" y="${ly}" class="en">${esc(n)}</text><text x="${lx}" y="${ly+14}" class="ed">${esc(dt)}</text>`;
+        if(now)svg+=`<circle cx="${X(e)-6}" cy="${base}" r="5" fill="${c}" class="now"/>`;
+      });
+    });
+    svg+='</svg>';box.innerHTML=svg;
+  };
+  const ero=new ResizeObserver(render);ero.observe(box);
 }
 
 /* Before/after chart: animates when it comes into view */
