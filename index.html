@@ -1,0 +1,1066 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gabriel Ugalde · Lead Consultant, AI &amp; Automation</title>
+<meta name="claude:search" content="A dark, second-brain style portfolio for an AI and automation professional, inspired by a knowledge graph. A live node graph drifts behind the hero, an interactive skill graph links his tools and skills, and there are case studies, an animated before-and-after chart, a career timeline, recommendations, an animated workflow, FAQ and a floating contact dock. Near-black with green, yellow and grey nodes, like an Obsidian graph view.">
+<meta name="description" content="Gabriel Ugalde, Lead Consultant in AI & Automation, Costa Rica. AI agents and workflow automations that turn hours of manual work into minutes.">
+<meta property="og:title" content="Gabriel Ugalde · AI & Automation">
+<meta property="og:description" content="AI agents and workflow automations that turn hours of manual work into minutes.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b1b1b'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-weight='800' font-size='28' fill='%23ff5a36' text-anchor='middle'%3EGU%3C/text%3E%3C/svg%3E">
+<meta property="og:image" content="gabriel.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a confident, calm personal portfolio built for a recruiter's ten-second scan
+   IDEA his second brain: a knowledge graph where people, processes and technology connect
+   PICTURE a live node graph behind the hero and the agent card, then an interactive skill graph
+   COLOUR graph-view near-black #1b1b1b, off-white, node orange-red #ff5a36 (areas, highlights), yellow #e6dc78 (leadership, skills), grey #b8b8b8 (tools)
+   TYPE Archivo expanded 800 display + Inter text
+   LAYOUT laptop: title left, agent card right, proof strip under both; phone: title, card, proof stacked */
+:root{color-scheme:dark;--bg:#1b1b1b;--bg2:#232323;--bg3:#2c2c2c;--ink:#f0f0ee;--txt:#cfcfcb;--mut:#8f8f8b;--line:#333333;--ac:#ff5a36;--y:#e6dc78;--g:#b8b8b8}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;font-stretch:125%;font-weight:800;letter-spacing:-.02em;line-height:1.02;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,5vw,62px)}
+h3{font-size:21px;font-stretch:110%}
+p{margin:0 0 12px}
+a{color:inherit}
+.band{padding-block:clamp(64px,9vw,128px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));border-top:1px solid var(--line)}
+.wrap{max-width:1240px;margin:0 auto}
+.ch{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:16px 48px;align-items:end;margin-bottom:clamp(32px,4vw,56px)}
+.ch .n{display:block;font:600 15px Inter,sans-serif;color:var(--ac);margin-bottom:14px;font-variant-numeric:tabular-nums}
+.ch p{color:var(--txt);margin:0;max-width:46ch}
+@media(max-width:780px){.ch{grid-template-columns:minmax(0,1fr)}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:99px;font:600 15px Inter,sans-serif;text-decoration:none;border:1px solid var(--ink);color:var(--ink);background:transparent;cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.btn:hover{background:var(--ink);color:var(--bg)}
+.btn.f{background:var(--ac);border-color:var(--ac);color:#fff}
+.btn.f:hover{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
+.skip{position:fixed;left:16px;top:-80px;z-index:50;background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:8px;font-weight:600}
+.skip:focus{top:12px}
+.btn.wa{border-color:#25d366;color:#fff;background:#1f9d55}
+.btn.wa:hover{background:#25d366;border-color:#25d366;color:#0b2416}
+.dock{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:25;display:flex;flex-direction:column;align-items:flex-end;gap:8px;transition:opacity .3s,transform .3s}
+.dock.hide{opacity:0;pointer-events:none;transform:translateY(10px)}
+.dk,.fab{display:inline-flex;align-items:center;gap:9px;width:11.5em;height:44px;padding:0 16px 0 14px;border-radius:99px;border:1px solid rgba(255,255,255,.12);color:#fff;font:600 14px Inter,sans-serif;white-space:nowrap;text-decoration:none;box-shadow:0 10px 24px -10px rgba(0,0,0,.6);transition:background .2s,transform .2s}
+.dk:hover,.fab:hover{transform:translateX(-3px)}
+.dk.li{background:#163a6e}.dk.li:hover{background:#1e4d91}
+.dk.em{background:#2c2c31}.dk.em:hover{background:#3a3a40}
+.dk.cd{background:#0f5a46}.dk.cd:hover{background:#137259}
+.fab{background:#1f9d55}.fab:hover{background:#25b863}
+@media(max-width:600px){.dk span,.fab span{display:none}.dk,.fab{width:44px;padding:0;justify-content:center}}
+
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#work">Skip to work</a>
+<nav class="dock" id="fab" aria-label="Contact Gabriel">
+  <a class="dk em" href="mailto:gabrielugaldecr@gmail.com" aria-label="Email Gabriel"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span>Email</span></a>
+  <a class="dk cd" href="https://www.credly.com/users/gabriel-ugalde.10602ae1/badges" target="_blank" rel="noopener" aria-label="Credly badges"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="M9 14.5 7.5 22l4.5-2.5 4.5 2.5L15 14.5"/><path d="M9.5 9l1.8 1.8L14.5 7.5"/></svg><span>Credly badges</span></a>
+</nav>
+
+<style>
+.top{position:fixed;inset:0 0 auto 0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .2s}
+.top.s{border-bottom-color:var(--line)}
+.top .in{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);max-width:calc(1240px + 10vw);margin:0 auto}
+.logo{font:800 18px Archivo,sans-serif;font-stretch:125%;text-decoration:none;letter-spacing:-.02em;white-space:nowrap}
+.inav{display:flex;gap:2px;margin-left:auto}
+.inav a{font-size:15px;font-weight:500;color:var(--mut);text-decoration:none;padding:10px 12px;border-radius:99px;white-space:nowrap}
+.inav a:hover{color:var(--ink)}
+.inav a.on{color:var(--ink);background:var(--bg3)}
+.top .r{display:flex;gap:8px;margin-left:8px}
+.top .btn{min-height:44px;padding:8px 18px}
+#mbtn{display:none}
+.kbtn{gap:8px;color:var(--txt);border-color:var(--line)}
+.kbtn:hover{background:var(--bg3);color:var(--ink);border-color:var(--line)}
+.kbtn kbd{font:600 12px Inter,sans-serif;color:var(--mut);border:1px solid var(--line);border-radius:6px;padding:1px 6px}
+@media(max-width:1100px){.kbtn kbd,.kbtn span{display:none}.kbtn{padding:8px 12px!important}}
+.rail{position:fixed;left:max(14px,1.4vw);top:50%;transform:translateY(-50%);z-index:15;display:none;flex-direction:column;gap:4px}
+.rail a{display:flex;align-items:center;gap:10px;height:30px;text-decoration:none;color:var(--mut);font:600 12px Inter,sans-serif;font-variant-numeric:tabular-nums}
+.rail a i{width:14px;height:2px;background:var(--line);transition:width .25s,background .25s}
+.rail a span{opacity:0;transform:translateX(-4px);transition:all .2s;white-space:nowrap;color:var(--txt)}
+.rail a:hover span{opacity:1;transform:none;background:var(--bg2);padding:2px 8px;border-radius:6px;border:1px solid var(--line)}
+.rail a.on{color:var(--ac)}
+.rail a.on i{width:26px;background:var(--ac)}
+@media(min-width:1400px){.rail{display:flex}}
+.cmd{position:fixed;inset:0;z-index:45;background:rgba(10,10,10,.6);backdrop-filter:blur(6px);display:none;justify-content:center;align-items:flex-start;padding:12vh 16px 16px}
+.cmd.open{display:flex;animation:fade .15s ease}
+.cmdb{width:min(620px,100%);background:var(--bg2);border:1px solid #3a3a3a;border-radius:14px;box-shadow:0 40px 80px -20px rgba(0,0,0,.8);overflow:hidden}
+.cmdb input{width:100%;font:16px Inter,sans-serif;color:var(--ink);background:transparent;border:0;border-bottom:1px solid var(--line);padding:18px 20px;outline:none}
+.cmdl{max-height:min(56vh,460px);overflow-y:auto;padding:8px}
+.cmdl .gh{font:600 12px Inter,sans-serif;color:var(--mut);padding:10px 12px 4px}
+.cmdl a{display:flex;align-items:center;gap:12px;min-height:44px;padding:8px 12px;border-radius:9px;color:var(--ink);text-decoration:none;font-size:15px;cursor:pointer}
+.cmdl a i{width:9px;height:9px;border-radius:50%;flex:none;background:var(--g)}
+.cmdl a i.p{background:var(--ac)}.cmdl a i.s{background:var(--y)}
+.cmdl a small{margin-left:auto;color:var(--mut);font-size:13px;white-space:nowrap}
+.cmdl a.sel{background:var(--bg3)}
+.cmdl .none{padding:18px 12px;color:var(--mut)}
+.cmdf{display:flex;gap:16px;padding:10px 16px;border-top:1px solid var(--line);font-size:12px;color:var(--mut)}
+.prog{position:absolute;left:0;bottom:-1px;height:2px;width:0;background:var(--ac)}
+@media(max-width:960px){.inav{display:none}#mbtn{display:inline-flex}.top .r{margin-left:auto}}
+#menu{position:fixed;inset:0;z-index:30;background:var(--bg);display:none;overflow-y:auto;padding:84px max(5vw,16px) 40px}
+#menu.open{display:block;animation:fade .25s ease}
+#menu ol{list-style:none;margin:0 auto;padding:0;max-width:1240px}
+#menu li a{display:flex;align-items:baseline;gap:16px;padding:16px 0;border-bottom:1px solid var(--line);text-decoration:none;font:800 clamp(28px,7vw,44px)/1.1 Archivo,sans-serif;font-stretch:125%;letter-spacing:-.02em}
+#menu li a span{font:600 14px Inter,sans-serif;color:var(--ac);min-width:2em}
+#menu .x{position:fixed;top:12px;right:max(5vw,16px)}
+@keyframes fade{from{opacity:0}}
+</style>
+<header class="top" id="topbar"><div class="in">
+  <a class="logo" href="#top">Gabriel Ugalde</a>
+  <nav class="inav" id="inav" aria-label="Sections"></nav>
+  <div class="r"><button class="btn kbtn" id="kbtn" type="button" aria-label="Search the site (Ctrl or Cmd + K)"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg><span>Search</span><kbd>⌘K</kbd></button><button class="btn" id="mbtn" type="button" aria-expanded="false" aria-controls="menu">Menu</button><a class="btn f" href="#contact">Contact</a></div>
+  <div class="prog" id="prog"></div>
+</div></header>
+<nav class="rail" id="rail" aria-label="Chapters"></nav>
+<div class="cmd" id="cmd" role="dialog" aria-modal="true" aria-label="Search the site">
+  <div class="cmdb">
+    <input id="cmdq" type="text" autocomplete="off" placeholder="Jump to a section, project, skill or contact…" aria-label="Search">
+    <div class="cmdl" id="cmdl" role="listbox"></div>
+    <div class="cmdf"><span>↑↓ to move</span><span>Enter to open</span><span>Esc to close</span></div>
+  </div>
+</div>
+<div id="menu" role="dialog" aria-modal="true" aria-label="Sections">
+  <button class="btn x" id="mclose" type="button">Close</button>
+  <ol id="mlist"></ol>
+</div>
+
+<style>
+.hero{padding-top:clamp(120px,14vw,170px);border-top:0;position:relative;overflow:hidden}
+.hero>.wrap{position:relative;z-index:1}
+#hg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:.75;-webkit-mask-image:linear-gradient(90deg,rgba(0,0,0,.35),#000 55%);mask-image:linear-gradient(90deg,rgba(0,0,0,.35),#000 55%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(32px,5vw,72px);align-items:center}
+.pill{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:500;color:var(--txt);padding:7px 14px;border:1px solid var(--line);border-radius:99px;margin-bottom:28px}
+.pill i{width:8px;height:8px;border-radius:50%;background:#3ddc84;box-shadow:0 0 0 4px rgba(61,220,132,.18)}
+.who{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin-bottom:28px}
+.who .pill{margin:0}
+.av{width:56px;height:56px;border-radius:50%;object-fit:cover;border:2px solid var(--line);flex:none}
+.hero h1{font-size:clamp(56px,9.6vw,148px);line-height:.86;letter-spacing:-.05em;text-transform:uppercase}
+.hero h1 span{display:block;color:var(--mut)}
+.hero .role{font:700 clamp(19px,2vw,26px)/1.25 Archivo,sans-serif;font-stretch:110%;margin:28px 0 14px}
+.hero .tag{font-size:clamp(17px,1.5vw,19px);color:var(--txt);max-width:44ch;margin:0}
+.hero .tag em{font-style:normal;color:var(--ink);font-weight:600;box-shadow:inset 0 -2px 0 var(--ac)}
+.cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:32px}
+.soc{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:22px;font-size:14px}
+.soc a{color:var(--mut);text-decoration:none;font-weight:500}
+.soc a:hover{color:var(--ink)}
+@media(max-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<style>
+.agent{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,2.4vw,26px);box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
+.agent .hd{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.agent .hd b{font:700 17px Archivo,sans-serif;font-stretch:105%}
+.agent .hd small{display:block;color:var(--mut);font-size:13px}
+.live{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:#3ddc84;white-space:nowrap}
+.live i{width:7px;height:7px;border-radius:50%;background:#3ddc84;animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.3}}
+.stg{list-style:none;margin:0;padding:18px 0 4px 26px;position:relative}
+.stg::before{content:"";position:absolute;left:4px;top:40px;bottom:34px;width:2px;background:var(--line)}
+.stg .tok{position:absolute;left:0;top:0;width:10px;height:10px;border-radius:50%;background:var(--ac);box-shadow:0 0 0 5px rgba(255,90,54,.2);transition:transform .7s cubic-bezier(.6,0,.4,1);z-index:1;transform:translateY(44px)}
+@keyframes run{0%,10%{transform:translateY(0)}45%,55%{transform:translateY(62px)}90%,100%{transform:translateY(124px)}}
+.stg li{display:grid;grid-template-columns:36px minmax(0,1fr) auto;gap:14px;align-items:center;min-height:62px;position:relative}
+.stg li>span{width:36px;height:36px;border-radius:10px;background:var(--bg3);border:1px solid var(--line);display:grid;place-items:center;font:700 14px Inter,sans-serif;color:var(--ink);transition:all .25s}
+.stg li.on>span{background:var(--ac);border-color:var(--ac);color:#fff}
+.stg li.on em{color:var(--ac)}
+.stg li em{transition:color .25s}
+.stg li b{font-weight:600;display:block;font-size:15px}
+.stg li small{color:var(--mut);font-size:13px}
+.stg li em{font-style:normal;font-size:13px;color:var(--mut);white-space:nowrap}
+.cmp{display:grid;gap:10px;padding-top:16px;border-top:1px solid var(--line);margin-top:8px}
+.cr{display:grid;grid-template-columns:6.5em minmax(0,1fr) 5.5em;gap:12px;align-items:center;font-size:14px}
+.cr span:first-child{color:var(--mut)}
+.cr .t{height:10px;border-radius:5px;background:var(--bg3);overflow:hidden}
+.cr .t i{display:block;height:100%;border-radius:5px}
+.cr .t i.m{width:100%;background:repeating-linear-gradient(135deg,#55555a 0 5px,#3a3a3e 5px 10px)}
+.cr .t i.a{width:11%;background:var(--ac)}
+.cr b{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.agent .foot{display:flex;justify-content:space-between;align-items:baseline;margin-top:16px;gap:12px}
+.agent .foot strong{font:800 clamp(34px,4vw,48px)/1 Archivo,sans-serif;font-stretch:115%;color:var(--ac);letter-spacing:-.03em}
+.agent .foot small{color:var(--mut);font-size:13px;text-align:right;max-width:16em}
+</style>
+<section class="band hero" id="top">
+  <canvas id="hg" aria-hidden="true"></canvas>
+  <div class="wrap">
+    <div>
+      <div class="who"><img class="av" src="gabriel.jpg" alt="Gabriel Ugalde" width="56" height="56"><div class="pill"><i></i>Open to new roles · On-site, hybrid or remote</div></div>
+      <h1>Gabriel <span>Ugalde</span></h1>
+      <p class="role">Lead Consultant, AI &amp; Automation · Agile Release Manager</p>
+      <p class="tag">I work where technology and people meet: I earn a team's trust in AI, then turn hours of their manual work into <em>minutes</em>.</p>
+      <div class="cta"><a class="btn f" href="#work">View case studies →</a><a class="btn" href="#contact">Get in touch</a></div>
+      <div class="soc">
+        <a href="https://www.linkedin.com/in/gabriel-ugalde-2981b3230/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://www.credly.com/users/gabriel-ugalde.10602ae1/badges" target="_blank" rel="noopener">Credly badges ↗</a>
+        <a href="mailto:gabrielugaldecr@gmail.com">gabrielugaldecr@gmail.com</a>
+      </div>
+    </div>
+    <div class="agent" aria-label="NPS AI Agent: one processing cycle, 90 minutes manually versus under 10 minutes with the agent">
+      <div class="hd"><div><b>NPS AI Agent</b><small>One processing cycle · built at IBM</small></div><span class="live"><i></i>Running</span></div>
+      <ol class="stg"><span class="tok" aria-hidden="true"></span>
+        <li><span>1</span><div><b>Collect NPS documents</b><small>Document collection, automated</small></div><em>IBM ICA</em></li>
+        <li><span>2</span><div><b>Extract &amp; classify</b><small>Custom agent does the reading</small></div><em>watsonx Orchestrate</em></li>
+        <li><span>3</span><div><b>Classified data ready</b><small>For the team to act on</small></div><em>Done</em></li>
+      </ol>
+      <div class="cmp">
+        <div class="cr"><span>Manual</span><div class="t"><i class="m"></i></div><b>90 min</b></div>
+        <div class="cr"><span>With agent</span><div class="t"><i class="a"></i></div><b>&lt; 10 min</b></div>
+      </div>
+      <div class="foot"><strong>−89%</strong><small>processing time per cycle, measured before and after launch</small></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.proof{padding:0 max(5vw,16px) clamp(56px,7vw,96px)}
+.proof .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--line)}
+.pf{padding:24px 20px 0 0}
+.pf+.pf{padding-left:20px;border-left:1px solid var(--line)}
+.pf b{display:block;font:800 clamp(34px,4.2vw,56px)/1 Archivo,sans-serif;font-stretch:115%;letter-spacing:-.035em;white-space:nowrap;margin-bottom:10px}
+.pf span{color:var(--txt);font-size:15px}
+@media(max-width:780px){.proof .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}.pf:nth-child(3){padding-left:0;border-left:0}.pf{padding-bottom:20px}}
+</style>
+<section class="proof" aria-label="Key results">
+  <div class="wrap">
+    <div class="pf"><b>1,200+</b><span>contractor requests delivered in 2026, over 90% on time</span></div>
+    <div class="pf"><b>100%</b><span>compliance in the internal audits I led, zero SLA breaches</span></div>
+    <div class="pf"><b>7</b><span>awards, including Top Student of IBM's AI &amp; Automation Academy</span></div>
+    <div class="pf"><b>+92</b><span>NPS or higher on the AI workshops I designed and ran</span></div>
+  </div>
+</section>
+
+<style>
+.feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.cs{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:26px;display:flex;flex-direction:column;text-align:left;color:var(--ink);font:inherit;cursor:pointer;transition:border-color .2s,transform .2s}
+.cs:hover{border-color:#55555a;transform:translateY(-3px)}
+.cs .n{color:var(--ac);font-size:14px;font-weight:600}
+.cs .big{font:800 clamp(44px,5vw,64px)/1 Archivo,sans-serif;font-stretch:115%;letter-spacing:-.04em;margin:28px 0 6px}
+.cs .bl{color:var(--mut);font-size:14px;margin-bottom:26px}
+.cs h3{margin-bottom:8px}
+.cs .rl{color:var(--txt);font-size:15px;margin-bottom:20px}
+.cs .go{margin-top:auto;font-weight:600;font-size:15px;display:flex;justify-content:space-between;align-items:center;padding-top:16px;border-top:1px solid var(--line)}
+.cs .go i{font-style:normal;color:var(--ac);transition:transform .2s}
+.cs:hover .go i{transform:translateX(4px)}
+.more{margin-top:clamp(40px,5vw,64px)}
+.more h3{font-size:16px;font-family:Inter,sans-serif;font-weight:600;color:var(--mut);letter-spacing:0;margin-bottom:12px}
+.mr{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.5fr) auto;gap:6px 28px;padding:20px 0;border-top:1px solid var(--line);align-items:baseline}
+.mr b{font:700 18px Archivo,sans-serif;font-stretch:105%}
+.mr .rl{display:block;color:var(--mut);font-size:14px;margin-top:4px}
+.mr p{color:var(--txt);margin:0}
+.mr .post{display:inline-flex;align-items:center;gap:6px;margin-top:12px;min-height:40px;padding:8px 14px;border:1px solid var(--line);border-radius:99px;font-size:14px;font-weight:600;color:var(--ink);text-decoration:none;transition:border-color .2s,color .2s}
+.mr .post:hover{border-color:var(--ac);color:var(--ac)}
+.mr .post span{color:var(--ac)}
+.mr p .post{display:flex;width:max-content;max-width:100%}
+.mr .k{font:800 26px/1 Archivo,sans-serif;font-stretch:110%;white-space:nowrap;text-align:right}
+.mr .k small{display:block;font:500 13px Inter,sans-serif;color:var(--mut);margin-top:6px}
+.tools{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.tools span{font-size:13px;color:var(--txt);border:1px solid var(--line);border-radius:99px;padding:3px 10px;white-space:nowrap}
+@media(max-width:960px){.feat{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.mr{grid-template-columns:minmax(0,1fr) auto}.mr p{grid-column:1/-1;grid-row:2}}
+.ov{position:fixed;inset:0;z-index:40;background:rgba(10,10,12,.72);backdrop-filter:blur(6px);display:grid;place-items:center;padding:16px;animation:fade .2s ease}
+.md{background:var(--bg2);border:1px solid var(--line);border-radius:16px;width:min(760px,100%);max-height:min(88vh,900px);overflow-y:auto;padding:clamp(22px,4vw,40px);position:relative}
+.md .x{position:sticky;top:0;float:right;min-height:44px;padding:8px 16px;background:var(--bg2)}
+.md .n{color:var(--ac);font-weight:600;font-size:14px}
+.md h3{font-size:clamp(26px,3.4vw,38px);margin:10px 0 8px}
+.md .rl{color:var(--mut);margin-bottom:24px}
+.md .res{display:flex;flex-wrap:wrap;gap:12px 36px;padding:18px 0;border-block:1px solid var(--line);margin-bottom:24px}
+.md .res b{display:block;font:800 34px/1 Archivo,sans-serif;font-stretch:115%;color:var(--ac)}
+.md .res span{font-size:14px;color:var(--txt)}
+.md h4{font:600 14px Inter,sans-serif;color:var(--mut);margin:22px 0 8px}
+.md p,.md li{color:var(--txt)}
+.md ul{margin:0;padding-left:20px}
+.md li{margin-bottom:8px}
+.calc{margin-top:clamp(40px,5vw,64px);display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--bg2)}
+.calc-in{padding:clamp(22px,3vw,32px)}
+.calc-in h3{font-size:clamp(22px,2.4vw,28px);margin-bottom:6px}
+.calc-in .s{color:var(--txt);margin-bottom:18px}
+.calc-in label{display:flex;justify-content:space-between;margin-top:22px;font-weight:600}
+.calc-in label b{font:800 22px Archivo,sans-serif;font-stretch:110%;color:var(--ac);font-variant-numeric:tabular-nums}
+.calc input[type=range]{width:100%;height:44px;accent-color:var(--ac);cursor:pointer}
+.calc .fine{font-size:14px;color:var(--mut);margin:2px 0 0}
+.calc-out{background:var(--bg3);border-left:1px solid var(--line);padding:clamp(22px,3vw,32px);display:flex;flex-direction:column;justify-content:center}
+.calc-num{font:800 clamp(56px,7vw,92px)/1 Archivo,sans-serif;font-stretch:115%;letter-spacing:-.04em;color:var(--ac);font-variant-numeric:tabular-nums}
+.calc-out .u{font-size:18px;font-weight:600;margin-top:8px}
+.calc-out .d{color:var(--txt)}
+.calc-gauge{height:10px;background:var(--line);border-radius:5px;margin-top:24px;overflow:hidden}
+.calc-gauge i{display:block;height:100%;background:var(--y);border-radius:5px;transition:width .35s ease}
+.calc-out small{display:block;margin-top:8px;font-size:13px;color:var(--mut)}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg button{min-height:44px;padding:8px 16px;border-radius:99px;border:1px solid var(--line);background:transparent;color:var(--txt);font:600 14px Inter,sans-serif;cursor:pointer}
+.seg button:hover{border-color:var(--g);color:var(--ink)}
+.seg button.on{background:var(--ac);border-color:var(--ac);color:#fff}
+.bcr{padding:16px 0;border-top:1px solid var(--line);transition:opacity .4s}
+.bc.run .bcr:not(.on){opacity:.4}
+.bch{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:8px}
+.bch b{font-weight:600}
+.bch span{font-size:13px;color:var(--mut);text-align:right}
+.bb{display:grid;grid-template-columns:5.5em minmax(0,1fr) 5em;gap:12px;align-items:center;font-size:14px;margin-top:6px}
+.bb>span{color:var(--mut)}
+.bb .t{height:10px;border-radius:5px;background:var(--bg3);overflow:hidden}
+.bb .t i{display:block;height:100%;width:0;border-radius:5px;transition:width 1.1s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+.bb .t i.m{background:repeating-linear-gradient(135deg,#55555a 0 5px,#3a3a3e 5px 10px)}
+.bb .t i.a{background:var(--ac);transition-delay:calc(var(--d,0s) + .6s)}
+.bc.go .bb .t i{width:var(--w)}
+.bc.go .bb .t i.a{min-width:6px}
+.bb b{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.bk{font-size:14px;font-weight:600;color:var(--mut);margin-bottom:10px}
+.bpg{display:flex;gap:6px;margin-top:24px}
+.bpg i{height:4px;flex:1;border-radius:2px;background:var(--line);transition:background .3s}
+.bpg i.on{background:var(--y)}
+@media(max-width:820px){.calc{grid-template-columns:minmax(0,1fr)}.calc-out{border-left:0;border-top:1px solid var(--line)}}
+.md .nav{display:flex;justify-content:space-between;gap:10px;margin-top:28px;padding-top:18px;border-top:1px solid var(--line)}
+.md .nav button{min-height:44px;padding:8px 16px}
+
+</style>
+<section class="band" id="work">
+  <div class="wrap">
+    <div class="ch"><div><span class="n">01</span><h2>Selected work</h2></div><p>Three case studies from my time at IBM, each with the problem, what I built and the measured result. Open one to read it.</p></div>
+    <div id="workApp"></div>
+    <div id="calc"></div>
+  </div>
+</section>
+
+<style>
+.recs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+.rc{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:clamp(22px,2.6vw,30px);display:flex;flex-direction:column;margin:0}
+.rc .q{font:800 64px/.6 Archivo,sans-serif;color:var(--y);height:30px}
+.rc blockquote{margin:0 0 24px;color:var(--txt);font-size:16px;line-height:1.65}
+.rc mark{background:none;color:var(--ink);font-weight:600;box-shadow:inset 0 -2px 0 var(--y)}
+.rc figcaption{margin-top:auto;display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px 14px;align-items:center;padding-top:18px;border-top:1px solid var(--line)}
+.rc .in{grid-row:span 3;width:44px;height:44px;border-radius:50%;background:var(--bg3);border:1px solid var(--line);display:grid;place-items:center;font:700 14px Inter,sans-serif;align-self:start}
+.rc b{font-weight:600}
+.rc .t{font-size:14px;color:var(--txt)}
+.rc .rel{font-size:13px;color:var(--mut)}
+.rc.lead{border-color:#4a4a4f}
+.recs+.src{margin-top:20px;font-size:14px;color:var(--mut)}
+.src a{color:var(--ink)}
+@media(max-width:1000px){.recs{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="recommendations">
+  <div class="wrap">
+    <div class="ch"><div><span class="n">02</span><h2>What my leaders say</h2></div><p>Recommendations from the managers and leads I worked with at IBM, as written on LinkedIn.</p></div>
+    <div class="recs">
+      <figure class="rc lead"><span class="q" aria-hidden="true">“</span>
+        <blockquote>I had the pleasure of working with Gabriel and witnessing his professional growth firsthand. Throughout our time working together, he consistently demonstrated a strong work ethic, dedication, and a genuine commitment to delivering excellent customer service. One of the qualities I particularly appreciate about Gabriel is his problem-solving mindset and ability to embrace innovation. He demonstrated <mark>a strong ability to leverage AI tools effectively, finding practical ways to improve processes</mark>, increase efficiency, and approach challenges…</blockquote>
+        <figcaption><span class="in" aria-hidden="true">DR</span><b>Diana Rodríguez Carvajal</b><span class="t">HR &amp; Contractor Operations · Team Leadership · Process Improvement</span><span class="rel">Managed Gabriel directly · Dec 2026</span></figcaption>
+      </figure>
+      <figure class="rc"><span class="q" aria-hidden="true">“</span>
+        <blockquote>I had the pleasure of working with Gabriel Ugalde during our Innovation Fair this year, where he demonstrated <mark>creativity, initiative, and a strong passion for innovation</mark>. Gabriel played an important role in developing and bringing forward innovative ideas, showing his ability to think outside the box and identify opportunities for improvement. I was particularly impressed by his presentation skills, confidence, and ability to clearly articulate his ideas in front of an audience. His enthusiasm, preparation, and willingness to challenge conventional thinking truly stood out. I highly recommend Gabriel and look forward to seeing the impact he will continue to make.</blockquote>
+        <figcaption><span class="in" aria-hidden="true">EU</span><b>Edgar Ugalde Alvarado</b><span class="t">WFM Leader, Public Market · WFM Costa Rica Lead</span><span class="rel">Senior colleague · Dec 2026</span></figcaption>
+      </figure>
+      <figure class="rc"><span class="q" aria-hidden="true">“</span>
+        <blockquote>Gabo I would like to recognize and thank you for all the support you provided during our time working together, particularly while providing support to SSA as vendor management. Your sense of <mark>responsibility, accountability, and ownership were truly outstanding</mark> and made a meaningful difference in our day-to-day work. I always appreciated your proactive approach, reliability, and commitment to following things through…</blockquote>
+        <figcaption><span class="in" aria-hidden="true">CV</span><b>Camila Villar</b><span class="t">SSA IBM Consulting Workforce Management Lead, IBM</span><span class="rel">Senior colleague · Dec 2026</span></figcaption>
+      </figure>
+    </div>
+    <p class="src">Read them in full on <a href="https://www.linkedin.com/in/gabriel-ugalde-2981b3230/" target="_blank" rel="noopener">my LinkedIn profile ↗</a></p>
+  </div>
+</section>
+
+<style>
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.sv{border-top:1px solid var(--ink);padding-top:24px}
+.sv svg{width:52px;height:52px;margin-bottom:22px}
+.sv h3{margin-bottom:10px}
+.sv p{color:var(--txt);margin-bottom:16px}
+@media(max-width:860px){.svc{grid-template-columns:minmax(0,1fr);gap:36px}}
+.tn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.tp{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:clamp(22px,2.6vw,30px)}
+.tp.now{border-color:var(--ac);background:linear-gradient(160deg,rgba(255,90,54,.10),var(--bg2) 55%)}
+.when{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--mut);margin-bottom:14px}
+.now .when{color:var(--ac)}
+.when i{width:8px;height:8px;border-radius:50%;background:var(--ac);animation:pulse 1.6s ease-in-out infinite}
+.tp h3{font-size:clamp(22px,2.4vw,28px);margin-bottom:14px}
+.tp ul{list-style:none;margin:0 0 18px;padding:0}
+.tp li{padding:9px 0;border-top:1px solid var(--line);color:var(--txt)}
+.tools span.now{border-color:var(--ac);color:var(--ink)}
+@media(max-width:780px){.tn{grid-template-columns:minmax(0,1fr)}}
+.kit,.badges{margin-top:clamp(48px,6vw,80px)}
+.kh{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:6px 24px;margin-bottom:18px}
+.kh h3{font-size:clamp(22px,2.4vw,28px)}
+.kh p{color:var(--mut);margin:0;font-size:15px}
+.kh a{color:var(--ink)}
+.kg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:1px solid var(--ink)}
+.kc{padding:20px 20px 4px 0}
+.kc+.kc{padding-left:20px;border-left:1px solid var(--line)}
+.kc b{display:block;font-weight:600;margin-bottom:12px}
+.kc .tools{margin-top:0}
+.kc .tools span.now{border-color:var(--ac);color:var(--ink)}
+.lg{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--mut);margin-top:14px}
+.lg i{width:12px;height:12px;border-radius:99px;border:1px solid var(--ac)}
+.bg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media(max-width:780px){.bg{grid-template-columns:minmax(0,1fr)}}
+.bd{display:grid;grid-template-columns:44px minmax(0,1fr);gap:2px 14px;align-items:center;background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.bd i{grid-row:span 2;width:44px;height:44px;border-radius:50%;border:2px solid var(--ac);display:grid;place-items:center;font-style:normal;font:700 12px Inter,sans-serif;color:var(--ac)}
+.bd b{font-weight:600;font-size:15px;line-height:1.3}
+.bd span{font-size:13px;color:var(--mut)}
+@media(max-width:960px){.kg{grid-template-columns:repeat(2,minmax(0,1fr))}.kc:nth-child(3){padding-left:0;border-left:0}}
+@media(max-width:520px){.kg{grid-template-columns:minmax(0,1fr)}.kc,.kc+.kc{padding:18px 0;border-left:0;border-bottom:1px solid var(--line)}}
+</style>
+<section class="band" id="services">
+  <div class="wrap">
+    <div class="ch"><div><span class="n">03</span><h2>What I bring to a team</h2></div><p>Enterprise experience from IBM, and what I keep building on my own today.</p></div>
+    <div class="tn">
+      <div class="tp">
+        <span class="when">2023 – 2026 · IBM Costa Rica</span>
+        <h3>What I shipped at IBM</h3>
+        <ul>
+          <li>Enterprise AI agents and automations</li>
+          <li>Agile delivery and AI releases</li>
+          <li>Process standardization and 100% audits</li>
+        </ul>
+        <div class="tools"><span>watsonx Orchestrate + ADK</span><span>IBM ICA</span><span>IBM Bob</span><span>IBM Cloud</span><span>Power Automate</span><span>SharePoint</span><span>SAP Fieldglass</span></div>
+      </div>
+      <div class="tp now">
+        <span class="when"><i></i>Now · independent</span>
+        <h3>What I'm building now</h3>
+        <ul>
+          <li>Personal AI agents, built and run locally</li>
+          <li>Coding with AI as a daily practice</li>
+          <li>Hands-on cloud and API projects</li>
+        </ul>
+        <div class="tools"><span class="now">Claude Code</span><span class="now">Copilot Studio</span><span class="now">Python</span><span class="now">APIs</span><span class="now">RAG</span><span class="now">Google Cloud</span><span class="now">Linux</span></div>
+      </div>
+    </div>
+
+    <div class="kit">
+      <div class="kh"><h3>Toolkit</h3><p>Everything I've worked with. Highlighted: what I use most today.</p></div>
+      <div class="kg" id="kit"></div>
+    </div>
+
+    <div class="badges">
+      <div class="kh"><h3>Verified badges</h3><p>More on my <a href="https://www.credly.com/users/gabriel-ugalde.10602ae1/badges" target="_blank" rel="noopener">Credly profile ↗</a></p></div>
+      <div class="bg" id="bdg"></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.kg2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,20em);gap:18px;align-items:stretch}
+.gfig{position:relative;min-height:660px;background:radial-gradient(120% 90% at 50% 40%,#202020,#1b1b1b 70%);border:1px solid var(--line);border-radius:16px;overflow:hidden;touch-action:none}
+.gfig canvas{position:absolute;inset:0;width:100%;height:100%;cursor:grab}
+.gfig canvas.drag{cursor:grabbing}
+.gleg{position:absolute;left:16px;top:14px;display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--txt);pointer-events:none}
+.gleg span{display:inline-flex;align-items:center;gap:7px}
+.gleg i{width:10px;height:10px;border-radius:50%}
+.gpan{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column;gap:14px}
+.gpan .ty{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--mut)}
+.gpan .ty i{width:10px;height:10px;border-radius:50%}
+.gpan h3{font-size:24px}
+.gpan .cnt{font-size:14px;color:var(--mut)}
+.gch{display:flex;flex-wrap:wrap;gap:6px}
+.gch button{display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:4px 12px;border-radius:99px;border:1px solid var(--line);background:transparent;color:var(--txt);font:500 13px Inter,sans-serif;cursor:pointer}
+.gch button:hover{border-color:var(--g);color:var(--ink)}
+.gch button i{width:7px;height:7px;border-radius:50%}
+.gpan .btn{align-self:flex-start;min-height:44px;padding:8px 18px}
+@media(max-width:900px){.kg2{grid-template-columns:minmax(0,1fr)}.gfig{min-height:440px}}
+</style>
+<section class="band" id="graph">
+  <div class="wrap">
+    <div class="ch"><div><span class="n">04</span><h2>Skill graph</h2></div><p>How my tools and skills connect, from my work and my Credly profile. Hover or tap a node, drag to rearrange.</p></div>
+    <div class="kg2">
+      <div class="gfig" id="gfig"><canvas id="gc" aria-label="Interactive graph of tools and skills. Use the panel to browse it by keyboard."></canvas>
+        <div class="gleg" aria-hidden="true"><span><i style="background:transparent;border:2px solid var(--ac)"></i>Areas</span><span><i style="background:var(--y)"></i>Skills</span><span><i style="background:var(--g)"></i>Tools</span></div>
+      </div>
+      <aside class="gpan" id="gpan" aria-live="polite"></aside>
+    </div>
+  </div>
+</section>
+
+
+<style>
+.wf{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:18px;align-items:stretch}
+.wfc{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:clamp(18px,2.4vw,26px);box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
+.wfc .hd{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-bottom:16px;border-bottom:1px solid var(--line)}
+.wfc .hd b{font:700 17px Archivo,sans-serif;font-stretch:105%}
+.wfc .hd small{display:block;color:var(--mut);font-size:13px}
+.wst{list-style:none;margin:0;padding:12px 0 4px 26px;position:relative}
+.wst::before{content:"";position:absolute;left:4px;top:42px;bottom:36px;width:2px;background:var(--line)}
+.wst .tok{position:absolute;left:0;top:0;width:10px;height:10px;border-radius:50%;background:var(--ac);box-shadow:0 0 0 5px rgba(255,90,54,.2);transition:transform .7s cubic-bezier(.6,0,.4,1);z-index:1}
+.wst li{position:relative}
+.wst button{width:100%;display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:14px;align-items:center;min-height:60px;padding:6px 10px 6px 0;background:none;border:0;border-radius:10px;color:var(--ink);font:inherit;text-align:left;cursor:pointer;transition:background .2s}
+.wst button:hover{background:var(--bg3)}
+.wst button>span{width:44px;height:44px;border-radius:12px;background:var(--bg3);border:1px solid var(--line);display:grid;place-items:center;font:700 15px Inter,sans-serif;color:var(--ink);transition:all .25s}
+.wst button b{display:block;font-weight:600;font-size:16px}
+.wst button small{color:var(--mut);font-size:13px}
+.wst button em{font-style:normal;font-size:13px;color:var(--mut);white-space:nowrap}
+.wst button.on>span{background:var(--ac);border-color:var(--ac);color:#fff}
+.wst button.on em{color:var(--ac)}
+.wfc .foot{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:14px;margin-top:6px;border-top:1px solid var(--line);font-size:13px;color:var(--mut)}
+.wfc .foot .ctl{display:flex;gap:8px}
+.wfc .foot button{min-height:40px;padding:6px 14px}
+.wfd{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:clamp(22px,3vw,32px);display:flex;flex-direction:column;justify-content:space-between;gap:24px}
+.wfd .k{font-size:14px;color:var(--ac);font-weight:600}
+.wfd h3{font-size:clamp(30px,3.6vw,44px);margin:8px 0 10px}
+.wfd p{color:var(--txt);font-size:17px;margin:0}
+.wfd .ex{border-top:1px solid var(--line);padding-top:18px}
+.wfd .ex b{display:block;font:800 clamp(44px,5.6vw,72px)/1 Archivo,sans-serif;font-stretch:115%;letter-spacing:-.04em;color:var(--ac)}
+.wfd .ex span{font-size:14px;color:var(--mut)}
+.wfd .pg{display:flex;gap:6px}
+.wfd .pg i{height:4px;flex:1;border-radius:2px;background:var(--line);transition:background .3s}
+.wfd .pg i.on{background:var(--ac)}
+@media(max-width:860px){.wf{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="process">
+  <div class="wrap">
+    <div class="ch"><div><span class="n">05</span><h2>How I work</h2></div><p>Five steps from manual work to measured result. Tap a step.</p></div>
+    <div class="wf">
+      <div class="wfc">
+        <div class="hd"><div><b>My workflow</b><small>From manual process to proven result</small></div><span class="live"><i></i>Running</span></div>
+        <ol class="wst" id="wst"><span class="tok" id="wtok" aria-hidden="true"></span></ol>
+        <div class="foot"><span>Example: NPS AI Agent</span><div class="ctl"><button class="btn" id="fprev" type="button" aria-label="Previous step">←</button><button class="btn" id="fnext" type="button" aria-label="Next step">→</button></div></div>
+      </div>
+      <div class="wfd" id="wfd" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.ab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,5vw,80px);align-items:start}
+.tl{margin-top:clamp(48px,6vw,80px)}
+.scroll{overflow-x:auto}
+.gantt{min-width:720px;border-top:1px solid var(--ink)}
+.gl{display:grid;grid-template-columns:15em minmax(0,1fr);align-items:center;border-bottom:1px solid var(--line)}
+.gl.lane{display:block;padding:12px 0 6px;font-weight:600;font-size:14px;color:var(--mut);border-bottom:0}
+.gl.lane i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:8px;vertical-align:1px}
+.gl .nm{padding:10px 12px 10px 0;font-size:14px;line-height:1.35}
+.gl .nm small{display:block;color:var(--mut);font-size:13px}
+.gt{position:relative;height:44px;background:repeating-linear-gradient(90deg,var(--line) 0 1px,transparent 1px calc(100%/5))}
+.gb{position:absolute;top:13px;height:18px;border-radius:9px;min-width:8px}
+.gb.now::after{content:"";position:absolute;right:-9px;top:1px;border:8px solid transparent;border-left-color:inherit;border-right:0}
+.gx{display:grid;grid-template-columns:15em minmax(0,1fr)}
+.gx .ys{display:grid;grid-template-columns:repeat(5,1fr);font-size:13px;color:var(--mut);font-weight:600}
+.gx .ys span{padding:8px 0 0 6px}
+.pt{display:grid;grid-template-columns:auto minmax(0,1fr);gap:24px;align-items:center;margin-bottom:28px}
+.pt img{width:clamp(120px,14vw,176px);aspect-ratio:1;border-radius:50%;object-fit:cover;border:2px solid var(--line)}
+.pt span{color:var(--mut);font-size:14px}
+.pt b{display:block;font:800 22px Archivo,sans-serif;font-stretch:110%;color:var(--ink)}
+.statement{font:800 clamp(26px,3.2vw,42px)/1.12 Archivo,sans-serif;font-stretch:110%;letter-spacing:-.025em;margin:0 0 24px;text-wrap:balance}
+.statement span{color:var(--mut)}
+.bio{color:var(--txt);font-size:17px;margin-bottom:24px}
+.bio b{color:var(--ink);font-weight:600}
+.xp{border-top:1px solid var(--ink)}
+.xr{display:grid;grid-template-columns:9.5em minmax(0,1fr);gap:4px 24px;padding:16px 0;border-bottom:1px solid var(--line)}
+.xr .d{color:var(--mut);font-size:14px;white-space:nowrap;padding-top:2px}
+.xr b{font-weight:600}
+.xr span:last-child{display:block;color:var(--mut);font-size:14px}
+.xr.now .d{color:var(--ac)}
+.aw{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.aw span{border:1px solid var(--y);border-radius:99px;padding:7px 14px;font-size:14px;color:var(--ink)}
+.aw span.k{border-color:var(--y);color:var(--ink)}
+@media(max-width:860px){.ab{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.xr{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="about">
+  <div class="wrap">
+    <div class="ch"><div><span class="n">06</span><h2>About &amp; experience</h2></div></div>
+    <div class="ab">
+      <div>
+        <div class="pt"><img src="gabriel.jpg" alt="Portrait of Gabriel Ugalde" width="176" height="176" loading="lazy"><span><b>Gabriel Ugalde</b>Lead Consultant, AI &amp; Automation · Heredia, Costa Rica</span></div>
+        <p class="statement">The hardest part of AI isn't the technology. <span>It's earning people's trust to use it. I lead with influence, and the results follow.</span></p>
+      </div>
+      <div>
+        <div class="bio">
+          <p>I'm Gabriel, an AI and automation professional from Costa Rica. In almost 4 years at <b>IBM</b> I led without formal authority: first as Agile Leader of our department's <b>AI Squad</b>, then as <b>Global Release Manager</b> for our AI agent, shipping configuration releases through the watsonx Orchestrate ADK with Python. Influence was all I had, and it taught me that caring about people is what produces the results.</p>
+          <p>I hold a bilingual BSBA from ULACIT, where I'm now doing an <b>MBA in Technology Management</b>. I'm looking for my next role in AI and automation, process improvement or delivery management, somewhere technology and people meet.</p>
+        </div>
+        <div class="aw" aria-label="Awards">
+          <span class="k">Top Student Award, AI &amp; Automation Academy</span><span>Entrepreneur Award, Q1 2026</span><span>Innovation Award</span><span>Kaizen Award</span><span>IM Champion Award</span><span>Client Champion Award</span><span>Team Focused Award</span>
+        </div>
+      </div>
+    </div>
+    <div class="tl">
+      <div class="kh"><h3>Five years of work and study, side by side</h3><p>My roles at IBM ran in parallel with a bachelor's, IBM's technical academy and now an MBA. Drawn to scale from January 2022.</p></div>
+      <div class="scroll"><div class="gantt" id="gantt"></div></div>
+    </div>
+  </div>
+</section>
+
+
+<style>
+.faq{border-top:1px solid var(--ink)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{display:grid;grid-template-columns:3em minmax(0,1fr) 24px;gap:12px;align-items:center;padding:22px 0;cursor:pointer;list-style:none;font:700 clamp(18px,2vw,22px)/1.3 Archivo,sans-serif;font-stretch:105%}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:hover{color:var(--ac)}
+.faq summary .n{font:600 14px Inter,sans-serif;color:var(--ac)}
+.faq summary i{font-style:normal;font-size:24px;color:var(--mut);transition:transform .2s;text-align:center}
+.faq details[open] summary i{transform:rotate(45deg);color:var(--ac)}
+.faq details p{padding:0 0 22px calc(3em + 12px);color:var(--txt);max-width:70ch;margin:0}
+@media(max-width:520px){.faq details p{padding-left:0}}
+</style>
+<section class="band" id="faq">
+  <div class="wrap">
+    <div class="ch"><div><span class="n">07</span><h2>Questions</h2></div><p>What recruiters usually ask me first.</p></div>
+    <div class="faq" id="faqs"></div>
+  </div>
+</section>
+
+<style>
+.end{padding:clamp(72px,10vw,150px) max(5vw,16px) 28px;border-top:1px solid var(--line)}
+.end .big{font:800 clamp(40px,7.5vw,112px)/.95 Archivo,sans-serif;font-stretch:120%;letter-spacing:-.04em;max-width:14ch;margin:0 0 36px}
+.end .big span{color:var(--ac)}
+.fb{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px;margin-top:clamp(56px,7vw,104px);padding-top:18px;border-top:1px solid var(--line);font-size:14px;color:var(--mut)}
+.fb nav{display:flex;flex-wrap:wrap;gap:6px 20px}
+.fb a{text-decoration:none}.fb a:hover{color:var(--ink)}
+.cta2{display:flex;flex-wrap:wrap;gap:10px}
+.cinfo{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:clamp(40px,5vw,64px);border-top:1px solid var(--ink)}
+.ci{padding:20px 20px 0 0;display:grid;gap:4px}
+.ci+.ci{padding-left:20px;border-left:1px solid var(--line)}
+.ci span{font-size:14px;color:var(--mut)}
+.ci a,.ci b{font:700 clamp(16px,1.6vw,19px) Archivo,sans-serif;font-stretch:105%;text-decoration:none;overflow-wrap:anywhere;color:var(--ink)}
+.ci a:hover{color:var(--ac)}
+#copied{font-size:14px;color:var(--ac);min-height:1.4em;margin:12px 0 0}
+@media(max-width:860px){.cinfo{grid-template-columns:repeat(2,minmax(0,1fr))}.ci:nth-child(3){padding-left:0;border-left:0}.ci{padding-bottom:16px}}
+@media(max-width:480px){.cinfo{grid-template-columns:minmax(0,1fr)}.ci,.ci+.ci{padding:16px 0;border-left:0;border-bottom:1px solid var(--line)}}
+</style>
+<footer class="end" id="contact">
+  <div class="wrap">
+    <p class="big">Have a process that eats <span>hours</span>?</p>
+    <div class="cta2"><a class="btn f" href="mailto:gabrielugaldecr@gmail.com">Let's talk →</a><button class="btn" id="copy" type="button">Copy email</button></div>
+    <p id="copied" aria-live="polite"></p>
+    <div class="cinfo">
+      <div class="ci"><span>Email</span><a href="mailto:gabrielugaldecr@gmail.com">gabrielugaldecr@gmail.com</a></div>
+      <div class="ci"><span>LinkedIn</span><a href="https://www.linkedin.com/in/gabriel-ugalde-2981b3230/" target="_blank" rel="noopener">Gabriel Ugalde ↗</a></div>
+      <div class="ci"><span>Credly</span><a href="https://www.credly.com/users/gabriel-ugalde.10602ae1/badges" target="_blank" rel="noopener">Verified badges ↗</a></div>
+    </div>
+    <div class="fb">
+      <span>© 2026 Gabriel Ugalde · Heredia, Costa Rica</span>
+      <nav><a href="#work">Work</a><a href="#recommendations">Recommendations</a><a href="#top">Back to top ↑</a></nav>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.2.0/umd/react.production.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.2.0/umd/react-dom.production.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/htm@3.1.1/dist/htm.umd.js"></script>
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const pad=i=>String(i).padStart(2,'0');
+
+/* Navigation */
+const sections=[['work','Work'],['recommendations','Recommendations'],['services','Services'],['graph','Graph'],['process','Process'],['about','About'],['faq','FAQ']];
+$('inav').innerHTML=sections.map(([id,t])=>`<a href="#${id}">${esc(t)}</a>`).join('');
+$('mlist').innerHTML=[['top','Home'],...sections,['contact','Contact']].map(([id,t],i)=>`<li><a href="#${id}"><span>${pad(i+1)}</span>${esc(t)}</a></li>`).join('');
+const menu=$('menu'),mbtn=$('mbtn');
+const setMenu=o=>{menu.classList.toggle('open',o);mbtn.setAttribute('aria-expanded',o);document.body.style.overflow=o?'hidden':'';(o?$('mclose'):mbtn).focus({preventScroll:true});};
+mbtn.addEventListener('click',()=>setMenu(true));
+$('mclose').addEventListener('click',()=>setMenu(false));
+menu.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false);});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.classList.contains('open'))setMenu(false);});
+$('rail').innerHTML=sections.map(([id,t],i)=>`<a href="#${id}"><i></i>${pad(i+1)}<span>${esc(t)}</span></a>`).join('');
+const navLinks=[...document.querySelectorAll('#inav a, #rail a')];
+const spy=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting)navLinks.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id));});},{rootMargin:'-45% 0px -50% 0px'});
+sections.forEach(([id])=>{const s=$(id);if(s)spy.observe(s);});
+const bar=$('topbar'),prog=$('prog');
+const onScroll=()=>{const h=document.documentElement;const p=h.scrollTop/Math.max(h.scrollHeight-h.clientHeight,1);prog.style.width=(p*100).toFixed(1)+'%';bar.classList.toggle('s',h.scrollTop>10);};
+addEventListener('scroll',onScroll,{passive:true});onScroll();
+
+/* Hero agent card: same step-by-step motion as the workflow in section 4 */
+{
+  const hli=[...document.querySelectorAll('.stg li')];
+  const htok=document.querySelector('.stg .tok');
+  let hi=0,htimer=null;
+  const hstep=i=>{hi=(i+hli.length)%hli.length;hli.forEach((l,j)=>l.classList.toggle('on',j===hi));const l=hli[hi];htok.style.transform=`translateY(${l.offsetTop+l.offsetHeight/2-5}px)`;};
+  hstep(0);
+  const hro=new ResizeObserver(()=>hstep(hi));hro.observe(document.querySelector('.stg'));
+  if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    const hio=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting&&!htimer){htimer=setInterval(()=>hstep(hi+1),2000);}else if(!e.isIntersecting&&htimer){clearInterval(htimer);htimer=null;}});},{threshold:.3});
+    hio.observe(document.querySelector('.agent'));
+  }
+}
+
+/* Contact dock: hide while the footer contact is on screen */
+const fab=$('fab');
+const fobs=new IntersectionObserver(es=>{es.forEach(e=>fab.classList.toggle('hide',e.isIntersecting));},{threshold:.15});
+fobs.observe($('contact'));
+
+/* Case studies (from CV) */
+const cases=[
+  {t:'NPS AI Agent',r:'Lead Developer & Agile Manager · AI Squad',big:'−89%',bl:'processing time per cycle',
+   ctx:'Processing NPS data was manual: collecting documents, then extracting and classifying the information by hand took about 90 minutes every cycle.',
+   did:['Founded the AI Squad and led it as Agile Manager, pushing an AI-and-automation-first way of working.','Engineered and deployed a custom NPS AI Agent with IBM ICA and watsonx Orchestrate to automate data extraction and classification.','Automated document collection so the agent starts from complete inputs.'],
+   res:[['90 → <10 min','per cycle'],['−89%','processing time']],c:['watsonx Orchestrate','IBM ICA','Agile','Scrum']},
+  {t:'Mismatch Detector Agent',r:'Developer · Microsoft Copilot & workflow automations',big:'5–10 s',bl:'per file check, down from 3–5 minutes',
+   ctx:'Compliance and documentation checks meant comparing files by hand, about 3 to 5 minutes per check, and preparing paired files took around an hour and a half.',
+   did:['Built the Mismatch Detector Agent in Copilot Studio, using M365 capabilities and API connections to link a full compliance and documentation workflow.','Automated the creation of two files with Copilot prompting.'],
+   res:[['3–5 min → 5–10 s','per file check'],['1 h 30 → 1 min','to create two files']],c:['Copilot Studio','Power Automate','SharePoint','APIs']},
+  {t:'Internal audit & compliance',r:'Audit Focal Point & Lead · BPOD and SSA markets',big:'100%',bl:'compliance, zero SLA breaches',
+   ctx:'Two internal audits, in April 2025 and September 2026, covered high-volume contractor transactions across several markets.',
+   did:['Managed the end-to-end audit deliverables through proactive stakeholder mapping and tracker management.','Kept transactions clean all year, with a 0% rate of unjustified operational escalations ("purple cases") across SSA and BPOD.'],
+   res:[['100%','compliance'],['0','SLA breaches'],['0%','unjustified escalations']],c:['Internal audit','Risk management','Stakeholder mapping']}
+];
+const more=[
+  {t:'ECM AI Assistant',r:'Release Manager',d:'Deployed new configurations of the department AI assistant with Python and the watsonx Orchestrate ADK, and prepared the IT audit presentation on IBM security and compliance.'},
+  {t:'AI Productivity Workshop',r:'Workshop leader & speaker',d:'Designed and delivered hands-on AI workshops that helped the team adopt generative AI.',k:'+92–95',kl:'NPS',link:['https://www.linkedin.com/feed/update/urn:li:activity:7446402023526223872/','See the workshop on LinkedIn']},
+  {t:'Acquisition contractor onboarding',r:'Onboarding Lead · LATAM',d:'Partnered with M&A, Procurement and Finance to onboard an acquired company\'s contractors, clearing approval and PO blockers in under 48 hours.',k:'50+',kl:'contractors, 5 countries'},
+  {t:'SSA market standardization',r:'Project Lead',d:'Unified onboarding, offboarding and PO forms during a major market transition, with shared trackers and weekly touchpoints to end silos.',k:'90%',kl:'standardization'}
+];
+const moreHTML=`<div class="more"><h3>More projects</h3>${more.map(m=>`<div class="mr"><div><b>${esc(m.t)}</b><span class="rl">${esc(m.r)}</span></div><p>${esc(m.d)}${m.link?`<a class="post" href="${esc(m.link[0])}">${esc(m.link[1])} <span aria-hidden="true">↗</span></a>`:''}</p><div class="k">${m.k?`${esc(m.k)}<small>${esc(m.kl)}</small>`:''}</div></div>`).join('')}</div>`;
+const caseCard=(c,i)=>`<div class="cs"><span class="n">${pad(i+1)} · Case study</span><div class="big">${esc(c.big)}</div><div class="bl">${esc(c.bl)}</div><h3>${esc(c.t)}</h3><div class="rl">${esc(c.r)}</div><p style="color:var(--txt)">${esc(c.ctx)}</p></div>`;
+$('workApp').innerHTML=`<div class="feat">${cases.map(caseCard).join('')}</div>${moreHTML}`;
+
+/* Toolkit and badges (badges from Credly) */
+const kit=[
+  ['AI agents & assistants',['Claude & Claude Code','Microsoft 365 Copilot','Copilot Studio','watsonx Orchestrate + ADK','IBM Bob','IBM ICA'],['Claude & Claude Code','Microsoft 365 Copilot','Copilot Studio']],
+  ['Automation & data',['Python','APIs','RAG','Excel (advanced)','Power Automate','SharePoint','LangChain','CrewAI'],['Python','APIs','RAG','Excel (advanced)']],
+  ['Cloud & engineering',['Google Cloud','Linux','SDLC tool suites','IBM Cloud','Cloud Run','Kubernetes Engine','Containers','gcloud CLI'],['Google Cloud','Linux','SDLC tool suites']],
+  ['Project management',['Scrum','Kanban','Release management','IBM Garage','Enterprise Design Thinking','Monday.com','SAP Fieldglass','SAP Ariba'],[]]
+];
+$('kit').innerHTML=kit.map(([h,l,now])=>`<div class="kc"><b>${esc(h)}</b><div class="tools">${l.map(x=>`<span${now.includes(x)?' class="now"':''}>${esc(x)}</span>`).join('')}</div></div>`).join('')+'';
+$('kit').insertAdjacentHTML('afterend','<div class="lg"><i></i>What I use most today</div>');
+const badges=[
+  ['IBM Generative & Agentic AI Foundation','IBM · valid to 2027'],
+  ['IBM Automation Practitioner','IBM · 2025'],
+  ['Project Management Fundamentals','IBM SkillsBuild · 2024']
+];
+$('bdg').innerHTML=badges.map(([t,s])=>`<div class="bd"><i aria-hidden="true">✓</i><b>${esc(t)}</b><span>${esc(s)}</span></div>`).join('');
+
+/* How I work: animated workflow card, like the hero agent card */
+const flow=[
+  ['Map','Find where the time goes','Process mapping','3 countries','processes mapped and unified'],
+  ['Measure','Time it, agree on the metric','Baseline','90 min','per NPS cycle, before'],
+  ['Build','Small agent, right platform','watsonx Orchestrate','1 agent','built to extract and classify'],
+  ['Release','Ship safely, train the team','ADK + Python','Live','managed config releases'],
+  ['Prove','Show before and after','Result','−89%','processing time, after']
+];
+let fi=0,fauto=true,ftimer=null;
+const wst=$('wst');
+wst.insertAdjacentHTML('beforeend',flow.map(([t,d,tag],i)=>`<li><button type="button" data-i="${i}"><span>${i+1}</span><div><b>${esc(t)}</b><small>${esc(d)}</small></div><em>${esc(tag)}</em></button></li>`).join(''));
+const wbtns=[...wst.querySelectorAll('button')];
+const showStep=i=>{
+  fi=(i+flow.length)%flow.length;
+  const [t,d,tag,big,bl]=flow[fi];
+  wbtns.forEach((b,j)=>{b.classList.toggle('on',j===fi);b.setAttribute('aria-current',j===fi?'step':'false');});
+  const li=wbtns[fi].parentElement;
+  $('wtok').style.transform=`translateY(${li.offsetTop+li.offsetHeight/2-5}px)`;
+  $('wfd').innerHTML=`<div><span class="k">Step ${fi+1} of ${flow.length} · ${esc(tag)}</span><h3>${esc(t)}</h3><p>${esc(d)}.</p></div><div><div class="ex"><b>${esc(big)}</b><span>${esc(bl)}</span></div><div class="pg" style="margin-top:20px">${flow.map((_,j)=>`<i class="${j<=fi?'on':''}"></i>`).join('')}</div></div>`;
+};
+const stopAuto=()=>{fauto=false;clearInterval(ftimer);ftimer=null;};
+wbtns.forEach(b=>b.addEventListener('click',()=>{stopAuto();showStep(+b.dataset.i);}));
+$('fprev').addEventListener('click',()=>{stopAuto();showStep(fi-1);});
+$('fnext').addEventListener('click',()=>{stopAuto();showStep(fi+1);});
+showStep(0);
+const wro=new ResizeObserver(()=>showStep(fi));wro.observe(wst);
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  const fio=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting&&fauto&&!ftimer){ftimer=setInterval(()=>{if(fauto)showStep(fi+1);},2400);}else if(!e.isIntersecting&&ftimer){clearInterval(ftimer);ftimer=null;}});},{threshold:.35});
+  fio.observe($('process'));
+}
+
+
+/* FAQ */
+const faqs=[
+  ['What kind of role are you looking for?','Mid to senior level roles that combine technology and business: leading people, automating workflows, process improvement and digital transformation. I come from business-facing operations with hands-on AI and automation delivery, and I\'m ready to make my next role a technical one.'],
+  ['Which AI and automation platforms have you shipped with?','IBM\'s watsonx products, including watsonx Orchestrate and its ADK, plus IBM Cloud, IBM Bob and IBM ICA. On the Microsoft side, Copilot, Copilot Studio, Power Automate and SharePoint, with Python for configuration and scripting. Today I also build with Claude and Claude Code. I\'ve also worked across several other tool suites for the full software development lifecycle (SDLC), and trained on LangChain, CrewAI and RAG at IBM\'s AI & Automation Academy.'],
+  ['Which regions and teams have you worked with?','I\'ve supported every country in the Americas, as well as the EMEA and APAC regions, working with cross-functional teams across operations, procurement, finance, M&A, HR and IT.'],
+  ['Is your background technical or business?','Both. I hold a BSBA from ULACIT and I\'m doing an MBA in Technology Management, and I completed IBM\'s AI & Automation Academy plus programming, infrastructure, data science and Google Cloud training.'],
+  ['What languages do you work in?','Spanish is my native language and my English is C1 (TOEIC 900/990), so I work comfortably with international teams in both.'],
+  ['Where are you based, and how do you want to work?','Heredia, Costa Rica, on Central Time (UTC−6). I\'m open to on-site, hybrid or remote roles.'],
+  ['Can I see your certifications and references?','Yes. My verified badges are on Credly, linked at the top and bottom of this page, and references from IBM leadership and ULACIT are available on request.']
+];
+$('faqs').innerHTML=faqs.map(([q,a],i)=>`<details${i===0?' open':''}><summary><span class="n">${pad(i+1)}</span><span>${esc(q)}</span><i aria-hidden="true">+</i></summary><p>${esc(a)}</p></details>`).join('');
+
+/* Copy email */
+const note=$('copied');
+$('copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText('gabrielugaldecr@gmail.com');note.textContent='Email copied: gabrielugaldecr@gmail.com';}catch(e){note.textContent='Copy is not available here. My email is gabrielugaldecr@gmail.com';}});
+
+/* Colours shared by the graphs */
+const CS=getComputedStyle(document.documentElement);
+const COL={p:CS.getPropertyValue('--ac').trim()||'#ff5a36',s:CS.getPropertyValue('--y').trim()||'#e6dc78',t:CS.getPropertyValue('--g').trim()||'#b8b8b8',h:'#f0f0ee',line:'#3a3a3a',txt:'#cfcfcb',bg:'#1b1b1b'};
+const REDUCE=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const jump=id=>{const el=$(id);if(el)el.scrollIntoView({behavior:REDUCE?'auto':'smooth'});};
+let seed=7;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+
+/* Hero: ambient node graph that reacts to the pointer */
+{
+  const cv=$('hg'),hero=$('top'),ctx=cv.getContext('2d');
+  let W=0,H=0,dpr=1,pts=[],mx=-9999,my=-9999,run=false,raf=0;
+  const build=()=>{
+    dpr=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;
+    cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+    const n=Math.min(78,Math.round(W*H/16000));seed=11;
+    pts=Array.from({length:n},()=>{const r=rnd();return{x:rnd()*W,y:rnd()*H,vx:(rnd()-.5)*.18,vy:(rnd()-.5)*.18,c:r<.5?COL.t:r<.78?COL.s:COL.p,r:2.2+rnd()*2.4};});
+  };
+  const frame=()=>{
+    ctx.clearRect(0,0,W,H);
+    const L=150;
+    for(const p of pts){
+      if(!REDUCE){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;}
+      const dx=mx-p.x,dy=my-p.y,d=Math.hypot(dx,dy);
+      if(d<180&&d>1){p.x-=dx/d*.35;p.y-=dy/d*.35;}
+    }
+    for(let i=0;i<pts.length;i++){const a=pts[i];
+      for(let j=i+1;j<pts.length;j++){const b=pts[j];const d=Math.hypot(a.x-b.x,a.y-b.y);
+        if(d<L){const near=Math.hypot((a.x+b.x)/2-mx,(a.y+b.y)/2-my)<170;
+          ctx.strokeStyle=near?'rgba(255,90,54,'+(1-d/L)*.55+')':'rgba(150,150,150,'+(1-d/L)*.28+')';
+          ctx.lineWidth=near?1.1:.7;ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke();}}}
+    for(const p of pts){const near=Math.hypot(p.x-mx,p.y-my)<170;ctx.globalAlpha=near?1:.8;ctx.fillStyle=p.c;ctx.beginPath();ctx.arc(p.x,p.y,near?p.r+1:p.r,0,7);ctx.fill();}
+    ctx.globalAlpha=1;
+    if(run&&!REDUCE)raf=requestAnimationFrame(frame);
+  };
+  const hgro=new ResizeObserver(()=>{build();frame();});hgro.observe(cv);
+  hero.addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect();mx=e.clientX-r.left;my=e.clientY-r.top;if(REDUCE)frame();});
+  hero.addEventListener('pointerleave',()=>{mx=my=-9999;if(REDUCE)frame();});
+  const hgio=new IntersectionObserver(es=>{es.forEach(e=>{run=e.isIntersecting;cancelAnimationFrame(raf);if(run)frame();});});hgio.observe(hero);
+}
+
+/* Skill graph: tools and skills from his work, LinkedIn and Credly */
+const GN=[
+  ['ai','AI & agents','h'],['auto','Automation & data','h'],['cloud','Cloud & engineering','h'],['pmg','Project management','h'],['lead','Leadership','h'],['proc','Process & customer','h'],
+  ['wxo','watsonx Orchestrate + ADK','t'],['ica','IBM ICA','t'],['bob','IBM Bob','t'],['cc','Claude Code','t'],['m365','Microsoft 365 Copilot','t'],['cps','Copilot Studio','t'],['lc','LangChain','t'],['crew','CrewAI','t'],
+  ['pa','Power Automate','t'],['sp','SharePoint','t'],['xl','Excel','t'],['py','Python','t'],['api','APIs','t'],['rag','RAG','t'],
+  ['ibmc','IBM Cloud','t'],['gcp','Google Cloud','t'],['lnx','Linux','t'],['ctr','Containers','t'],['sdlc','SDLC tool suites','t'],
+  ['mon','Monday.com','t'],['sapf','SAP Fieldglass','t'],['sapa','SAP Ariba','t'],
+  ['gen','Generative AI','s'],['agents','AI agents','s'],['pe','Prompt engineering','s'],['ml','Machine learning','s'],['nlp','NLP','s'],['tai','Trustworthy AI','s'],
+  ['wf','Workflows','s'],['ta','Test automation','s'],['da','Data analysis','s'],
+  ['ccmp','Cloud computing','s'],['sd','Software development','s'],
+  ['agile','Agile','s'],['scrum','Scrum','s'],['kan','Kanban','s'],['spr','Sprint planning','s'],['rel','Release management','s'],['scope','Scope management','s'],['risk','Risk management','s'],['dt','Design thinking','s'],
+  ['ldr','Team leadership','s'],['stake','Stakeholder management','s'],['collab','Collaboration','s'],['comm','Communication','s'],['pres','Giving presentations','s'],['grow','Growth mindset','s'],['crit','Critical thinking','s'],['ps','Problem solving','s'],['chg','Change management','s'],['eq','Emotional intelligence','s'],
+  ['pi','Process improvement','s'],['pm','Process mapping','s'],['sla','SLA management','s'],['qm','Quality management','s'],['cm','Contractor management','s'],['csx','Customer success','s'],['brm','Business relationships','s'],['cons','Consulting','s']
+];
+const GE=[
+  ['ai',['wxo','ica','bob','cc','m365','cps','lc','crew','gen','agents','pe','ml','nlp','tai']],
+  ['auto',['pa','sp','xl','py','api','rag','wf','ta','da']],
+  ['cloud',['ibmc','gcp','lnx','ctr','sdlc','ccmp','sd']],
+  ['pmg',['mon','agile','scrum','kan','spr','rel','scope','risk','dt']],
+  ['lead',['ldr','stake','collab','comm','pres','grow','crit','ps','chg','eq']],
+  ['proc',['sapf','sapa','pi','pm','sla','qm','cm','csx','brm','cons']],
+  ['wxo',['ica','py','agents']],['cps',['pa','m365','agents']],['pa',['sp','wf']],['rag',['lc','gen']],['cc',['py','sd']],['gcp',['lnx','ccmp']],['ctr',['lnx']],
+  ['agile',['scrum','kan']],['scrum',['spr']],['rel',['sdlc']],['pi',['pm']],['stake',['brm']],['gen',['pe']],['xl',['da']],['ibmc',['ccmp']],['sapf',['cm']],['ldr',['chg']]
+];
+const TYPE={s:'Skill',t:'Tool',h:'Category'};
+seed=5;const gNodes=GN.map(([id,l,t])=>({id,l,t,x:0,y:0,fx:null,fy:null,ph:rnd()*6.28}));
+const gById=Object.fromEntries(gNodes.map(n=>[n.id,n]));
+const gLinks=[];GE.forEach(([a,bs])=>bs.forEach(b=>gLinks.push([gById[a],gById[b]])));
+const gAdj={};gNodes.forEach(n=>gAdj[n.id]=new Set());gLinks.forEach(([a,b])=>{gAdj[a.id].add(b.id);gAdj[b.id].add(a.id);});
+let gSel=null,gHover=null;
+const gColor=t=>t==='s'?COL.s:t==='h'?COL.p:COL.t;
+const gRad=n=>n.t==='h'?11:n.t==='t'?6.5:5;
+let gSelect=()=>{};
+{
+  const fig=$('gfig'),cv=$('gc'),ctx=cv.getContext('2d');
+  let W=0,H=0,dpr=1,alpha=1,raf=0,vis=false,drag=null,moved=false;
+  const place=()=>{seed=3;const hubs=gNodes.filter(n=>n.t==='h');hubs.forEach((n,i)=>{const a=i/hubs.length*6.28+.5;const sm=W<600;n.ax=.5+Math.cos(a)*(sm?.24:.29);n.ay=.5+Math.sin(a)*(sm?.2:.25);n.x=n.ax*W;n.y=n.ay*H;});gNodes.forEach(n=>{if(n.t!=='h'){const hub=gNodes.find(h=>h.t==='h'&&gAdj[h.id].has(n.id))||{x:W/2,y:H/2};n.x=hub.x+(rnd()-.5)*90;n.y=hub.y+(rnd()-.5)*90;}});};
+  const size=()=>{dpr=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);place();alpha=1;};
+  let temp=60,gT=0;
+  const step=()=>{
+    const n=gNodes.length,k=.66*Math.sqrt(W*H/n);
+    for(const a of gNodes){a.dx=0;a.dy=0;}
+    for(let i=0;i<n;i++){const a=gNodes[i];
+      for(let j=i+1;j<n;j++){const b=gNodes[j];let dx=a.x-b.x,dy=a.y-b.y,d=Math.hypot(dx,dy)||.1;const f=k*k/d;dx=dx/d*f;dy=dy/d*f;a.dx+=dx;a.dy+=dy;b.dx-=dx;b.dy-=dy;}}
+    for(const [a,b] of gLinks){const w=(a.t==='h'||b.t==='h')?1.5:.5;let dx=a.x-b.x,dy=a.y-b.y,d=Math.hypot(dx,dy)||.1;const f=d*d/k*w;dx=dx/d*f;dy=dy/d*f;a.dx-=dx;a.dy-=dy;b.dx+=dx;b.dy+=dy;}
+    const mx=Math.min(110,W*.12),my=56;
+    for(const a of gNodes){
+      if(a.t==="h"){a.dx+=(a.ax*W-a.x)*k*.14;a.dy+=(a.ay*H-a.y)*k*.14;}else{const sm=W<600;a.dx+=(W/2-a.x)*k*(sm?.05:.02);a.dy+=(H/2-a.y)*k*(sm?.06:.028);}
+      if(!REDUCE){a.dx+=Math.cos(gT*.7+a.ph)*k*1.6;a.dy+=Math.sin(gT*.55+a.ph*1.3)*k*1.6;}
+      if(a.fx!=null){a.x=a.fx;a.y=a.fy;continue;}
+      const d=Math.hypot(a.dx,a.dy)||1,mv=Math.min(d,temp);
+      a.x+=a.dx/d*mv;a.y+=a.dy/d*mv;
+      a.x=Math.max(mx,Math.min(W-mx,a.x));a.y=Math.max(my,Math.min(H-my-14,a.y));
+    }
+    temp=Math.max(temp*.965,.55);alpha=temp/60;gT+=.016;
+  };
+  const focus=()=>gSel||gHover;
+  const draw=()=>{
+    ctx.clearRect(0,0,W,H);
+    const f=focus(),nb=f?gAdj[f.id]:null;
+    for(const [a,b] of gLinks){
+      const on=f&&(a===f||b===f);
+      ctx.strokeStyle=on?gColor(a===f?b.t:a.t):f?'rgba(80,80,80,.35)':'rgba(120,120,120,.45)';
+      ctx.globalAlpha=on?.9:1;ctx.lineWidth=on?1.6:.8;ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke();
+    }
+    ctx.globalAlpha=1;
+    ctx.font='500 12px Inter, system-ui, sans-serif';ctx.textAlign='center';ctx.lineJoin='round';
+    for(const n of gNodes){
+      const dim=f&&n!==f&&!nb.has(n.id);const r=gRad(n)+(n===f?3:0);
+      ctx.globalAlpha=dim?.22:1;
+      if(n.t==='h'){ctx.strokeStyle=COL.p;ctx.lineWidth=2.5;ctx.fillStyle=COL.bg;ctx.beginPath();ctx.arc(n.x,n.y,r,0,7);ctx.fill();ctx.stroke();ctx.fillStyle=COL.p;ctx.beginPath();ctx.arc(n.x,n.y,4.5,0,7);ctx.fill();}
+      else{ctx.fillStyle=gColor(n.t);ctx.beginPath();ctx.arc(n.x,n.y,r,0,7);ctx.fill();}
+      if(n===f){ctx.strokeStyle=gColor(n.t);ctx.globalAlpha=.35;ctx.lineWidth=6;ctx.beginPath();ctx.arc(n.x,n.y,r+5,0,7);ctx.stroke();ctx.globalAlpha=1;}
+      const show=!f||!dim;
+      if(show&&(n.t==='h'||(W>520&&!f)||(f&&!dim))){
+        ctx.globalAlpha=dim?.22:(n.t==='s'&&!f?.78:1);ctx.font=(n.t==='h'||n===f?'600 ':'500 ')+(n.t==='h'?13:n.t==='s'?11:12)+'px Inter, system-ui, sans-serif';
+        const tw=ctx.measureText(n.l).width,lx=Math.max(tw/2+6,Math.min(W-tw/2-6,n.x));ctx.strokeStyle=COL.bg;ctx.lineWidth=4;ctx.strokeText(n.l,lx,n.y+r+(n.t==='s'?13:15));ctx.fillStyle=n.t==='h'?'#f0f0ee':n.t==='s'?'#e9e3a6':COL.txt;ctx.fillText(n.l,lx,n.y+r+(n.t==='s'?13:15));
+      }
+    }
+    ctx.globalAlpha=1;
+  };
+  const loop=()=>{if(!REDUCE)step();draw();if(vis&&!REDUCE)raf=requestAnimationFrame(loop);};
+  const kick=(a=.6)=>{temp=Math.max(temp,a*30);alpha=temp/60;cancelAnimationFrame(raf);if(vis)loop();else draw();};
+  const settle=()=>{temp=Math.min(W,H)/6;for(let i=0;i<320;i++)step();temp=.6;alpha=temp/60;};
+  const hit=(x,y)=>{let best=null,bd=1e9;for(const n of gNodes){const d=Math.hypot(n.x-x,n.y-y);if(d<gRad(n)+10&&d<bd){bd=d;best=n;}}return best;};
+  const pos=e=>{const r=cv.getBoundingClientRect();return[e.clientX-r.left,e.clientY-r.top];};
+  cv.addEventListener('pointerdown',e=>{const [x,y]=pos(e);const n=hit(x,y);moved=false;if(n){drag=n;n.fx=x;n.fy=y;cv.setPointerCapture(e.pointerId);cv.classList.add('drag');kick(.3);}});
+  cv.addEventListener('pointermove',e=>{const [x,y]=pos(e);if(drag){moved=true;drag.fx=x;drag.fy=y;kick(.3);return;}const n=hit(x,y);if(n!==gHover&&e.pointerType==='mouse'){gHover=n;cv.style.cursor=n?'pointer':'grab';if(!gSel)renderPanel(n);draw();}});
+  cv.addEventListener('pointerup',e=>{const [x,y]=pos(e);if(drag){drag.fx=drag.fy=null;const n=drag;drag=null;cv.classList.remove('drag');if(!moved)gSelect(n===gSel?null:n);kick(.2);}else if(!hit(x,y))gSelect(null);});
+  cv.addEventListener('pointerleave',()=>{if(gHover){gHover=null;if(!gSel)renderPanel(null);draw();}});
+  gSelect=n=>{gSel=n;renderPanel(n);draw();};
+  const gro=new ResizeObserver(()=>{size();settle();draw();});gro.observe(cv);
+  const gio=new IntersectionObserver(es=>{es.forEach(e=>{vis=e.isIntersecting;if(vis)kick(.15);else cancelAnimationFrame(raf);});},{threshold:.1});gio.observe(fig);
+}
+function renderPanel(n){
+  const P=$('gpan');
+  const dot=t=>`<i style="background:${gColor(t)}"></i>`;
+  if(!n){
+    const pro=gNodes.filter(x=>x.t==='h');
+    P.innerHTML=`<span class="ty">${dot('h')}Explore</span><h3>Pick a node</h3><p class="cnt">${gNodes.length} nodes · ${gLinks.length} connections</p><div class="gch">${pro.map(x=>`<button type="button" data-g="${x.id}">${dot(x.t)}${esc(x.l)}</button>`).join('')}</div>`;
+  }else{
+    const nb=[...gAdj[n.id]].map(id=>gById[id]).sort((a,b)=>'hts'.indexOf(a.t)-'hts'.indexOf(b.t));
+    P.innerHTML=`<span class="ty">${dot(n.t)}${TYPE[n.t]}</span><h3>${esc(n.l)}</h3><p class="cnt">Connected to ${nb.length}</p><div class="gch">${nb.map(x=>`<button type="button" data-g="${x.id}">${dot(x.t)}${esc(x.l)}</button>`).join('')}</div>${gSel?'<button class="btn" type="button" data-g="">Clear</button>':''}`;
+  }
+}
+$('gpan').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.case!=null&&window.__openCase){window.__openCase(+b.dataset.case);return;}if(b.dataset.g!=null)gSelect(b.dataset.g?gById[b.dataset.g]:null);});
+renderPanel(null);
+
+/* Career timeline (from the first version), months from Jan 2022 */
+{
+  const m=(y,mo)=>(y-2022)*12+mo-1,SPAN=60;
+  const lanes=[
+    ['Work at IBM',COL.p,[['Contractor Fulfillment Specialist','Apr 2024 – Dec 2026',m(2024,4),m(2026,12)+1],['Workforce Management Intern','Sept 2023 – Apr 2024',m(2023,9),m(2024,4)+1]]],
+    ['IBM Learning Now program',COL.t,[['AI & Automation Academy','Jun – Dec 2025 · Top Student',m(2025,6),m(2025,12)+1],['Infrastructure Bootcamp','Jun – Jul 2025',m(2025,6),m(2025,7)+1],['Programming Bootcamp','Mar – Apr 2025',m(2025,3),m(2025,4)+1]]],
+    ['ULACIT and certifications',COL.s,[['MBA in Technology Management','Apr 2026 – in progress',m(2026,4),SPAN,1],['Google Cloud Computing Foundations','Jan – Aug 2026',m(2026,1),m(2026,8)+1],['BSBA, bilingual','Jan 2022 – Dec 2025',m(2022,1),m(2025,12)+1],['Data Science with Python Bootcamp','Aug – Oct 2022',m(2022,8),m(2022,10)+1]]]
+  ];
+  $('gantt').innerHTML=lanes.map(([lane,c,items])=>`<div class="gl lane"><i style="background:${c}"></i>${esc(lane)}</div>`+items.map(([n,d,s,e,now])=>`<div class="gl"><div class="nm">${esc(n)}<small>${esc(d)}</small></div><div class="gt"><div class="gb${now?' now':''}" style="left:${(s/SPAN*100).toFixed(2)}%;width:${(Math.max(e-s,1)/SPAN*100).toFixed(2)}%;background:${c};border-color:${c}" title="${esc(n)}"></div></div></div>`).join('')).join('')+`<div class="gx"><span></span><div class="ys">${[2022,2023,2024,2025,2026].map(y=>`<span>${y}</span>`).join('')}</div></div>`;
+}
+
+/* Before/after chart: animates when it comes into view */
+{
+  const BC=[['Mismatch Detector Agent','per file check','3–5 min','5–10 s',3,97],['NPS AI Agent','per processing cycle','90 min','< 10 min',11,89],['Copilot file creation','to create two files','1 h 30','1 min',1.1,99]];
+  $('calc').innerHTML=`<div class="calc bc" id="bc"><div class="calc-in"><h3>From hours to minutes, measured</h3><p class="s">Time per task before and after my automations at IBM.</p>${BC.map(([t,u,a,b,w],i)=>`<div class="bcr" style="--d:${i*.25}s"><div class="bch"><b>${esc(t)}</b><span>${esc(u)}</span></div><div class="bb"><span>Manual</span><div class="t"><i class="m" style="--w:100%"></i></div><b>${esc(a)}</b></div><div class="bb"><span>Automated</span><div class="t"><i class="a" style="--w:${w}%"></i></div><b>${esc(b)}</b></div></div>`).join('')}<p class="fine">Measured before and after each launch.</p></div><div class="calc-out"><span class="bk" id="bck"></span><div class="calc-num" id="bcn">0%</div><div class="u" id="bcu"></div><div class="d" id="bcd"></div><div class="bpg" id="bcp">${BC.map(()=>'<i></i>').join('')}</div></div></div>`;
+  const box=$('bc'),rows=[...box.querySelectorAll('.bcr')],dots=[...$('bcp').children],num=$('bcn');
+  let bi=0,bt=null,braf=0;
+  const count=v=>{cancelAnimationFrame(braf);if(REDUCE){num.textContent='−'+v+'%';return;}const t0=performance.now();const f=t=>{const p=Math.min((t-t0)/700,1);num.textContent='−'+Math.round(v*(1-Math.pow(1-p,3)))+'%';if(p<1)braf=requestAnimationFrame(f);};braf=requestAnimationFrame(f);};
+  const show=i=>{bi=i%BC.length;const [t,u,a,b,,v]=BC[bi];rows.forEach((r,j)=>r.classList.toggle('on',j===bi));dots.forEach((d,j)=>d.classList.toggle('on',j===bi));$('bck').textContent=t;$('bcu').textContent='less time '+u;$('bcd').textContent=a+' → '+b;count(v);};
+  show(0);
+  if(REDUCE){box.classList.add('go');}
+  else{
+    const bio=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){if(!box.classList.contains('go')){box.classList.add('go');setTimeout(()=>{box.classList.add('run');show(0);},1400);}if(!bt)bt=setInterval(()=>show(bi+1),3200);}else if(bt){clearInterval(bt);bt=null;}});},{threshold:.35});
+    bio.observe(box);
+  }
+}
+
+/* Command palette: Ctrl/Cmd + K */
+{
+  const cmd=$('cmd'),q=$('cmdq'),list=$('cmdl');
+  const items=[
+    ...sections.map(([id,t])=>({g:'Sections',l:t,k:'s',go:()=>jump(id),hint:'Section'})),
+    {g:'Sections',l:'Contact',k:'s',go:()=>jump('contact'),hint:'Section'},
+    ...cases.map((c,i)=>({g:'Case studies',l:c.t,k:'p',go:()=>{jump('work');window.__openCase&&window.__openCase(i);},hint:'Case study'})),
+    {g:'Contact',l:'Copy email',k:'t',go:async()=>{try{await navigator.clipboard.writeText('gabrielugaldecr@gmail.com');}catch(e){}jump('contact');$('copied').textContent='Email: gabrielugaldecr@gmail.com';},hint:'gabrielugaldecr@gmail.com'},
+    {g:'Contact',l:'LinkedIn profile',k:'t',href:'https://www.linkedin.com/in/gabriel-ugalde-2981b3230/',hint:'LinkedIn'},
+    {g:'Contact',l:'Credly badges',k:'t',href:'https://www.credly.com/users/gabriel-ugalde.10602ae1/badges',hint:'Credly'},
+    {g:'Contact',l:'Email Gabriel',k:'t',href:'mailto:gabrielugaldecr@gmail.com',hint:'Email'},
+    ...gNodes.map(n=>({g:'Skill graph',l:n.l,k:n.t==='h'?'p':n.t,go:()=>{jump('graph');gSelect(n);},hint:TYPE[n.t]}))
+  ];
+  let shown=[],sel=0;
+  const render=()=>{
+    const v=q.value.trim().toLowerCase();
+    shown=items.filter(i=>!v||i.l.toLowerCase().includes(v)||i.g.toLowerCase().includes(v)).slice(0,40);
+    sel=Math.min(sel,Math.max(shown.length-1,0));
+    let last='';
+    list.innerHTML=shown.length?shown.map((it,i)=>{const h=it.g!==last?`<div class="gh">${esc(it.g)}</div>`:'';last=it.g;return h+`<a role="option" data-i="${i}" ${it.href?`href="${esc(it.href)}"`:'href="#" data-go="1"'} class="${i===sel?'sel':''}" aria-selected="${i===sel}"><i class="${it.k}"></i>${esc(it.l)}<small>${esc(it.hint)}</small></a>`;}).join(''):'<div class="none">No matches</div>';
+    const s=list.querySelector('.sel');if(s)s.scrollIntoView({block:'nearest'});
+  };
+  const open=()=>{cmd.classList.add('open');q.value='';sel=0;render();q.focus();document.body.style.overflow='hidden';};
+  const close=()=>{cmd.classList.remove('open');document.body.style.overflow='';};
+  const run=i=>{const it=shown[i];if(!it)return;close();if(it.go)setTimeout(it.go,30);};
+  $('kbtn').addEventListener('click',open);
+  document.addEventListener('keydown',e=>{
+    if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){e.preventDefault();cmd.classList.contains('open')?close():open();return;}
+    if(!cmd.classList.contains('open'))return;
+    if(e.key==='Escape'){close();$('kbtn').focus();}
+    else if(e.key==='ArrowDown'){e.preventDefault();sel=Math.min(sel+1,shown.length-1);render();}
+    else if(e.key==='ArrowUp'){e.preventDefault();sel=Math.max(sel-1,0);render();}
+    else if(e.key==='Enter'){e.preventDefault();const a=list.querySelector('.sel');if(!a)return;if(shown[sel].href){close();a.click();}else run(sel);}
+  });
+  q.addEventListener('input',()=>{sel=0;render();});
+  list.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;const i=+a.dataset.i;if(a.dataset.go){e.preventDefault();run(i);}else close();});
+  cmd.addEventListener('click',e=>{if(e.target===cmd)close();});
+}
+
+/* React: case study cards + detail view, calculator */
+if(window.React&&window.ReactDOM&&window.htm){
+  const R=window.React,{useState,useEffect,useRef}=R,html=window.htm.bind(R.createElement);
+  function Modal({c,i,onClose,onNav}){
+    const ref=useRef(null);
+    useEffect(()=>{
+      const prev=document.activeElement;
+      ref.current&&ref.current.focus();
+      document.body.style.overflow='hidden';
+      const k=e=>{if(e.key==='Escape')onClose();if(e.key==='ArrowRight')onNav(1);if(e.key==='ArrowLeft')onNav(-1);};
+      document.addEventListener('keydown',k);
+      return()=>{document.removeEventListener('keydown',k);document.body.style.overflow='';prev&&prev.focus&&prev.focus({preventScroll:true});};
+    },[onNav]);
+    return html`<div className="ov" onClick=${e=>{if(e.target===e.currentTarget)onClose();}}>
+      <div className="md" role="dialog" aria-modal="true" aria-labelledby="mdt">
+        <button ref=${ref} className="btn x" type="button" onClick=${onClose}>Close</button>
+        <span className="n">${pad(i+1)} · Case study</span>
+        <h3 id="mdt">${c.t}</h3>
+        <div className="rl">${c.r}</div>
+        <div className="res">${c.res.map(([b,s])=>html`<div key=${b}><b>${b}</b><span>${s}</span></div>`)}</div>
+        <h4>The problem</h4><p>${c.ctx}</p>
+        <h4>What I did</h4><ul>${c.did.map(d=>html`<li key=${d}>${d}</li>`)}</ul>
+        <h4>Tools</h4><div className="tools">${c.c.map(t=>html`<span key=${t}>${t}</span>`)}</div>
+        <div className="nav"><button className="btn" type="button" onClick=${()=>onNav(-1)}>← Previous</button><button className="btn" type="button" onClick=${()=>onNav(1)}>Next →</button></div>
+      </div>
+    </div>`;
+  }
+  function Work(){
+    const [open,setOpen]=useState(-1);
+    useEffect(()=>{window.__openCase=setOpen;},[]);
+    const nav=R.useCallback(d=>setOpen(o=>(o+d+cases.length)%cases.length),[]);
+    return html`<div>
+      <div className="feat">${cases.map((c,i)=>html`<button key=${c.t} type="button" className="cs" onClick=${()=>setOpen(i)} aria-haspopup="dialog">
+        <span className="n">${pad(i+1)} · Case study</span>
+        <div className="big">${c.big}</div><div className="bl">${c.bl}</div>
+        <h3>${c.t}</h3><div className="rl">${c.r}</div>
+        <div className="go">Read case study<i aria-hidden="true">→</i></div>
+      </button>`)}</div>
+      <div dangerouslySetInnerHTML=${{__html:moreHTML}}></div>
+      ${open>=0&&html`<${Modal} key=${open} c=${cases[open]} i=${open} onNav=${nav} onClose=${()=>setOpen(-1)} />`}
+    </div>`;
+  }
+  const autos=[
+    {id:'mm',t:'Mismatch Detector Agent',save:232.5/60,unit:'File checks',def:60,max:300},
+    {id:'nps',t:'NPS AI Agent',save:80,unit:'NPS cycles',def:4,max:20},
+    {id:'cp',t:'Copilot file creation',save:89,unit:'File pairs',def:3,max:20}
+  ];
+  const fmt=n=>n>=100?Math.round(n).toLocaleString('en-US'):n.toFixed(1).replace(/\.0$/,'');
+  function Calc(){
+    const [id,setId]=useState('mm');
+    const [n,setN]=useState(60);
+    const a=autos.find(x=>x.id===id);
+    const hrs=a.save*n*48/60, days=hrs/8, share=Math.min(days/250*100,100);
+    return html`<div className="calc">
+      <div className="calc-in">
+        <h3>What would this save your team?</h3>
+        <p className="s">Pick one of my automations and set how often your team does that task.</p>
+        <div className="seg" role="radiogroup" aria-label="Automation">
+          ${autos.map(x=>html`<button key=${x.id} type="button" role="radio" aria-checked=${x.id===id} className=${x.id===id?'on':''} onClick=${()=>{setId(x.id);setN(x.def);}}>${x.t}</button>`)}
+        </div>
+        <label htmlFor="runs"><span>${a.unit} per week</span><b>${n}</b></label>
+        <input id="runs" type="range" min="1" max=${a.max} value=${n} onChange=${e=>setN(+e.target.value)} />
+        <p className="fine">Estimate from the time per task I measured at IBM, over 48 working weeks a year.</p>
+      </div>
+      <div className="calc-out" aria-live="polite">
+        <div className="calc-num">${fmt(hrs)}</div>
+        <div className="u">hours saved a year</div>
+        <div className="d">about ${fmt(days)} working days</div>
+        <div className="calc-gauge"><i style=${{width:share+'%'}}></i></div>
+        <small>${Math.round(share)}% of one person's 250-day work year</small>
+      </div>
+    </div>`;
+  }
+  ReactDOM.createRoot($('workApp')).render(html`<${Work} />`);
+}
+}
+</script>
+</body>
+</html>
